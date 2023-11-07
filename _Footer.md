@@ -1,4 +1,5 @@
-`"korean_name": "임민재",
+```
+"korean_name": "임민재",
     "phone": "01089996372",
     "phone_masked": "010****6372",
 
@@ -20,4 +21,5 @@
     "english_address": "eiei",
     "english_address_detail": "eiei",
     "english_address_city": "eiei",
-    "english_address_state": "eiei", `
+    "english_address_state": "eiei", 
+```
