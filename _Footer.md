@@ -1,1 +1,1 @@
-•
+Analytics.setUserProperty(true, forName: "is_marketing_agreed")
