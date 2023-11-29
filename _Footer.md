@@ -1,19 +1,49 @@
-목적) 서버에서 받은 공개키 하드코딩
+import Foundation
+import Security
 
-1. 대칭키를 가지고있는가?(키체인에서 가져오기)
 
-없다면
+struct RSA {
 
-2. 서버에 대칭키조회 API를 호출한다
+static func encrypt(string: String, publicKey: String?) -> String? {
+    guard let publicKey = publicKey else { return nil }
 
-	2-1. RSA(비대칭) 키 페어 생성 (private_from_Client, Public_from_Client) > private_from_Client키를 보유
+    let keyString = publicKey.replacingOccurrences(of: "-----BEGIN RSA PUBLIC KEY-----\n", with: "").replacingOccurrences(of: "\n-----END RSA PUBLIC KEY-----", with: "")
+    guard let data = Data(base64Encoded: keyString) else { return nil }
 
-	2-2. 파라메터 생성: 'Public_from_Client'를 'Server-공개키'로 RSA암호화한값
-		Server-공개키(스트링) > RSA.init(String)
-		RSA.ency / RSA.decryp
+    var attributes: CFDictionary {
+        return [kSecAttrKeyType         : kSecAttrKeyTypeRSA,
+                kSecAttrKeyClass        : kSecAttrKeyClassPublic,
+                kSecAttrKeySizeInBits   : 2048,
+                kSecReturnPersistentRef : true] as CFDictionary
+    }
 
-	2-3. response data를 암호화된 대칭키를 private_from_Client를 사용해서 복호화한다
+    var error: Unmanaged<CFError>? = nil
+    guard let secKey = SecKeyCreateWithData(data as CFData, attributes, &error) else {
+        print(error.debugDescription)
+        return nil
+    }
+    return encrypt(string: string, publicKey: secKey)
+}
 
-	2-4. 키체인에 저장한다
+static func encrypt(string: String, publicKey: SecKey) -> String? {
+    let buffer = [UInt8](string.utf8)
 
-3. 2번에서 오류 발생시 앱 진입을 시키지 않는다 > 팝업을 띄우고 메세지는 서버에서내려준다 결정한다 > 버튼액션은 팝업 후 앱종료시키기
+    var keySize   = SecKeyGetBlockSize(publicKey)
+    var keyBuffer = [UInt8](repeating: 0, count: keySize)
+
+    // Encrypto  should less than key length
+    guard SecKeyEncrypt(publicKey, SecPadding.PKCS1, buffer, buffer.count, &keyBuffer, &keySize) == errSecSuccess else { return nil }
+    return Data(bytes: keyBuffer, count: keySize).base64EncodedString()
+   }
+}
+
+
+
+-----------
+
+var pemString = "-----BEGIN RSA PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAl/zjMK4w1XZAnpIqLeTAMW7cEUNIifP3HjmUavvc2+oPG1QjNCfxQM6LulZSl6qRim2JGxbc3yvnbMRJqch6IhJ/ysbTekVSqOjskIRGxq0pg0J8PqF3ZZQK6D7BYHi6iaJUMVV0ISB5LogJouyOWqsZyiEjgPz3jj0HIrh14Q6wPZVMpVbIwQR9nZp5gU5minseCyZfQs3PArgXgnzRPdw7Hb0/NY5OVE2Rz1SFTnda6w12SEu1IsVhVhJz1QteNrwNwJAT6WgZd+xnOZhU3Ei+EQK2SijfEGqmWNt1utJygK/0APy8w7VTol7ygbqfuHevGcg90QEXjxZKCjkXkQIDAQAB\n-----END RSA PUBLIC KEY-----"
+
+
+let password = "abcdefg"
+let encryptedPassword = RSA.encrypt(string: password, publicKey: pemString)
+print(encryptedPassword)
