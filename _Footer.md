@@ -1,49 +1,10 @@
-import Foundation
-import Security
-
-
-struct RSA {
-
-static func encrypt(string: String, publicKey: String?) -> String? {
-    guard let publicKey = publicKey else { return nil }
-
-    let keyString = publicKey.replacingOccurrences(of: "-----BEGIN RSA PUBLIC KEY-----\n", with: "").replacingOccurrences(of: "\n-----END RSA PUBLIC KEY-----", with: "")
-    guard let data = Data(base64Encoded: keyString) else { return nil }
-
-    var attributes: CFDictionary {
-        return [kSecAttrKeyType         : kSecAttrKeyTypeRSA,
-                kSecAttrKeyClass        : kSecAttrKeyClassPublic,
-                kSecAttrKeySizeInBits   : 2048,
-                kSecReturnPersistentRef : true] as CFDictionary
-    }
-
-    var error: Unmanaged<CFError>? = nil
-    guard let secKey = SecKeyCreateWithData(data as CFData, attributes, &error) else {
-        print(error.debugDescription)
-        return nil
-    }
-    return encrypt(string: string, publicKey: secKey)
-}
-
-static func encrypt(string: String, publicKey: SecKey) -> String? {
-    let buffer = [UInt8](string.utf8)
-
-    var keySize   = SecKeyGetBlockSize(publicKey)
-    var keyBuffer = [UInt8](repeating: 0, count: keySize)
-
-    // Encrypto  should less than key length
-    guard SecKeyEncrypt(publicKey, SecPadding.PKCS1, buffer, buffer.count, &keyBuffer, &keySize) == errSecSuccess else { return nil }
-    return Data(bytes: keyBuffer, count: keySize).base64EncodedString()
-   }
-}
-
-
-
------------
-
-var pemString = "-----BEGIN RSA PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAl/zjMK4w1XZAnpIqLeTAMW7cEUNIifP3HjmUavvc2+oPG1QjNCfxQM6LulZSl6qRim2JGxbc3yvnbMRJqch6IhJ/ysbTekVSqOjskIRGxq0pg0J8PqF3ZZQK6D7BYHi6iaJUMVV0ISB5LogJouyOWqsZyiEjgPz3jj0HIrh14Q6wPZVMpVbIwQR9nZp5gU5minseCyZfQs3PArgXgnzRPdw7Hb0/NY5OVE2Rz1SFTnda6w12SEu1IsVhVhJz1QteNrwNwJAT6WgZd+xnOZhU3Ei+EQK2SijfEGqmWNt1utJygK/0APy8w7VTol7ygbqfuHevGcg90QEXjxZKCjkXkQIDAQAB\n-----END RSA PUBLIC KEY-----"
-
-
-let password = "abcdefg"
-let encryptedPassword = RSA.encrypt(string: password, publicKey: pemString)
-print(encryptedPassword)
+================= 클라이언트 Public Key 생성: 
+	MIIBCgKCAQEAr9TluUGQI5UjQDp1z7NFAw8LZfewV91m2Uo7bORN0TVqbLKfu5ijfUUQDkddbs+RTvby7yhIZDMRUcxdBWn9d0DT9vE4nq/UXiCP6V+wUeug8Fykxohkrvp9fbFHAsgOdcfWj7cSNz6A0bw9QbcasoxXoT2NyQR/KASM7SCWNrTo6hHJTFYeY0DL7ChXt/JWhuYfSwztAC/3WYtY4cddJeq0XnVV3XKmUl6E/DHewj7oHOKbRArs962GKeiMHmQ+uD+llPQVzDlNPs95e7lkUYHdy4ClR17LYW6jOf3Ob/lFsoC2Cb0x1ohGJhFA9d77pkhpfgTQ3D0xa387Vjt7qQIDAQAB
+================= 클라이언트 Public Key Data[UInt8]: 
+	[48, 130, 1, 10, 2, 130, 1, 1, 0, 175, 212, 229, 185, 65, 144, 35, 149, 35, 64, 58, 117, 207, 179, 69, 3, 15, 11, 101, 247, 176, 87, 221, 102, 217, 74, 59, 108, 228, 77, 209, 53, 106, 108, 178, 159, 187, 152, 163, 125, 69, 16, 14, 71, 93, 110, 207, 145, 78, 246, 242, 239, 40, 72, 100, 51, 17, 81, 204, 93, 5, 105, 253, 119, 64, 211, 246, 241, 56, 158, 175, 212, 94, 32, 143, 233, 95, 176, 81, 235, 160, 240, 92, 164, 198, 136, 100, 174, 250, 125, 125, 177, 71, 2, 200, 14, 117, 199, 214, 143, 183, 18, 55, 62, 128, 209, 188, 61, 65, 183, 26, 178, 140, 87, 161, 61, 141, 201, 4, 127, 40, 4, 140, 237, 32, 150, 54, 180, 232, 234, 17, 201, 76, 86, 30, 99, 64, 203, 236, 40, 87, 183, 242, 86, 134, 230, 31, 75, 12, 237, 0, 47, 247, 89, 139, 88, 225, 199, 93, 37, 234, 180, 94, 117, 85, 221, 114, 166, 82, 94, 132, 252, 49, 222, 194, 62, 232, 28, 226, 155, 68, 10, 236, 247, 173, 134, 41, 232, 140, 30, 100, 62, 184, 63, 165, 148, 244, 21, 204, 57, 77, 62, 207, 121, 123, 185, 100, 81, 129, 221, 203, 128, 165, 71, 94, 203, 97, 110, 163, 57, 253, 206, 111, 249, 69, 178, 128, 182, 9, 189, 49, 214, 136, 70, 38, 17, 64, 245, 222, 251, 166, 72, 105, 126, 4, 208, 220, 61, 49, 107, 127, 59, 86, 59, 123, 169, 2, 3, 1, 0, 1]
+================= 서버 Public Key String: 
+	MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA2LYS96ZSNVKdT6DjxFJPzulasbsEQqCkvqHxmBqS7RnSIyaVQ/Jw+RXEfbYIAWKz8s11S6Df+vdGHhbtdxYC1InZ3Og5P49fjqV+2bOd02zxt6MEQ9J13E+FVZfvu1hYk9P6SNdGAYRxTSUew6WpT0IcW4tV08KpDoAyoZC88xoI1X9dG6pFzulT78a0/L+1v1zGau5ICJgi1tl0LTump2/f1doT9l9EQwcN7Y5r5u6MtiSYqAwgHzBXmY333tgZpWCnu3vIagrmqeMQ/ejzfcb4YCSzIPejNaKpjhHzQfbdL6TM5PLLPfmgb0J58/iJ6YQvwgEzBvLsTYfHgtRDWWBtHGO+QUMNtxOh1bjfMqIYeJvgnaqWIWP6y9siUHgy+XTxlpIuwbvJlYKMeixdzzMXcOLxzlE9BxA7Ku+nGm4L1R47vdaYKoTk7pVAzqjrheZHQ0ScG8EWAa9zr0NA33zb+HvQonDQynZtW1MIEIe9UWgkyY77JVBRwZj3LU7FCJEd49/lYCTAbwgsU+Pc+zAJC5HRZi5lIa/GdwuxNtRNPiZgPXwjCTUJ9cjIYIR4zgOyxkWROEtONRjTcTnQ0DKix7tICQS3N90ZK2ffMraru608LwvZlH4eF2OfBh48mGvxMQqKE5rJ5lwfj2dcpuH+IQKsqjAeZ2i8No8LHSMCAwEAAQ==
+================= 서버 Public Key로 클라이언트 Public Key 암호화 시작
+================= 서버 Public Key로 클라이언트 Public Key 암호화 완료: 
+	fvefQnFmQZiFJZorXn9HF97j+FKtgfigFIOIPAUwBAkq48Fg2zWE26NfplCIWmYDL2cB89Fr6of7z+GKor17rdDw70SFLslPwm2HxWYt17eeMPZ/vhqV85BaE8go3kWwfWqbwrc14y4wQhJeogG+XRYEcxqDBegVkEOcja+B31m29Is06v9TUgFID2bTFaoGuWu/7oxRMDqMZPMqQ9EE9q2HYyoo2HQSYVQUKmmVmiVdxozovH+IO2oMmWZHBTIBK7xbfkogUF56A+tNvyc+6rTh7RI1qDIVXhN/pjx+UiK9Y1CeOj8RNTbQ2OqPokbRTHM92XZ8ikOtCHWfabtHNRj9hIUV/QAjMWMxNth7eq0QEJ/ucRoCwmMOW+3jkWOmWrVnIyNZT8jio/U+Lp96YxQRO1Z8Wpyl3tyPmQ4H/LAVzdaob6RqdMaGIkP4FlEg4VX0ghDwzQRzV+FpQ46FE9Sq4mELon7+rdt7rsjZshNTMCURbMH+wewmRMACr0Rgto3SeXKvYX8rsa9zWK8YBhB6IPbhKLHTbNEdYpEr/q9esT9FUg3xi5URqUzR0VEYUlzq/Lc2dgiXnDNbhyxGtSvfNsPLXOHs8e1Ca/UQshGHoWsLE/sArQn7Y9ujJhNdrhoGT2l4nssb32lkcFXYeAC5t6jk+cp0ppLKepzMj/k=
+Message from debugger: killed
