@@ -1,4 +1,23 @@
 ```
+guard let messageData = Data(base64Encoded: encryptedString, options: []) else {
+print(“Bad message to decrypt”)
+return nil
+} //1
+guard let decryptData = SecKeyCreateDecryptedData(
+privateKey,
+SecKeyAlgorithm.eciesEncryptionStandardX963SHA256AESGCM,
+messageData as CFData,
+nil) else {
+print(“Decryption Error”)
+return nil
+} //2
+let decryptedData = decryptData as Data
+guard
+let decryptedString = String(data: decryptedData, encoding: String.Encoding.utf8) else {
+print(“Error retrieving string”)
+}
+
+
 class RSAKeyEncoding: NSObject {
 
   // ASN.1 identifiers
