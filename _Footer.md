@@ -1,3 +1,4 @@
+
 var statusCode: OSStatus
         var publicKey: SecKey?
         var privateKey: SecKey?
@@ -15,6 +16,13 @@ var statusCode: OSStatus
   
    
         statusCode = SecKeyGeneratePair(keyPairAttr as CFDictionary, &publicKey, &privateKey)
+
+
+var error:Unmanaged<CFError>?
+if let cfdata = SecKeyCopyExternalRepresentation(publicKey!, &error) {
+   let data:Data = cfdata as Data
+   let b64Key = data.base64EncodedString()
+}
 
 -----------
 
