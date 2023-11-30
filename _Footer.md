@@ -1,3 +1,23 @@
+var statusCode: OSStatus
+        var publicKey: SecKey?
+        var privateKey: SecKey?
+   
+        let publicKeyAttribute: [NSObject : NSObject] = [kSecAttrIsPermanent: true as NSObject, kSecAttrApplicationTag: "com.anu.keys.apppublic".data(using: String.Encoding.utf8)! as NSObject]
+   
+        let privateKeyAtrribute: [NSObject: NSObject] = [kSecAttrIsPermanent: true as NSObject, kSecAttrApplicationTag: "com.anu.keys.appprivate".data(using: String.Encoding.utf8)! as NSObject]
+   
+        var keyPairAttr = [NSObject: Any]()
+        keyPairAttr[kSecAttrType] = kSecAttrKeyTypeRSA
+        keyPairAttr[kSecAttrKeySizeInBits] = 2048
+        keyPairAttr[kSecReturnData] = true
+        keyPairAttr[kSecPublicKeyAttrs] = publicKeyAttribute
+        keyPairAttr[kSecPrivateKeyAttrs] = privateKeyAtrribute
+  
+   
+        statusCode = SecKeyGeneratePair(keyPairAttr as CFDictionary, &publicKey, &privateKey)
+
+-----------
+
 MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzi88vvDJjb/YJpC0YzQ4b5IcsHEonBLl20ZJ9q5NaZ6KO+cdhbJq6efoRQxts+q7yy/H9viZuPAtjzN9bTN8QutIpQrHd/H0haoyWVcJCS/fDT3qPUOr/7aRtRZv10YPYYdgf2qCYdsNlSUn9ksvuBORc3rJ9G5NApi3XdUshSTnBbFyp47WWmHaShg1cnGa3C5tQsqK9IzrZ9iDcPYUDbCo6kYhcM84P5bW8n3qxrpKx/LaFkDU6HjCVdgETZ09Dz0K9zytYBTji1AKPKMS2rNcinSJS3YEsRQFTa0hYHZbZ6yKU/A/4I+zxFC8cLa3YhGWlAlNZDB5Sj4vFwF65QIDAQAB
 
 ================= 클라이언트 Public Key 생성: 	MIIBCgKCAQEAmeh1yTVFzfU1vZaNVTSgzC1Oc5BJatyD3+VKL/EwRoMDoEraqfFP52F7z7C996z+FeRQXRXnw6LaTqsggbM7F0osWBnEXkiszWl/eQFdaPyzSS1VqtDCizfridAVyde4+mntiJ0C8vHcWXRxPQX/TbNp14qFIccMKlwb9kDutbJvaWDnBTw1pTlc7Amf2BVN/A7k7uNaytxNN9PFNIrdOs6fWY5NGA+z+ZrDOt5bM/btKVdz1aKt/Gg0JULuxm0Rbaw3sSEs87bvyqbyq8bDOQvAdbR5tDPh/t7hwtx2kPxpzXQVW8uOaEnQWFoidw0k6HintcS5r78WKDptbD8XawIDAQAB
