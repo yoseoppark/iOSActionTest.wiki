@@ -1,4 +1,16 @@
 ```
+let message = “4043 1710 2843 4577” //1
+guard let messageData = message.data(using: String.Encoding.utf8) else {
+print(“Bad message to encrypt”)
+} //2
+guard let encryptData = SecKeyCreateEncryptedData(
+publicKey,
+SecKeyAlgorithm.eciesEncryptionStandardX963SHA256AESGCM,
+messageData as CFData,
+nil) else {
+print(“Encryption Error”)
+}
+
 guard let messageData = Data(base64Encoded: encryptedString, options: []) else {
 print(“Bad message to decrypt”)
 return nil
