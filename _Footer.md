@@ -1,3 +1,4 @@
+```
 class RSAKeyEncoding: NSObject {
 
   // ASN.1 identifiers
@@ -73,7 +74,6 @@ class RSAKeyEncoding: NSObject {
   }
 }
 
-
 extension SecKey {
   func asBase64() throws -> String {
     var dataPtr: CFTypeRef?
@@ -99,3 +99,4 @@ extension SecKey {
     }
   }
 }
+```
