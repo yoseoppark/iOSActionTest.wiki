@@ -1,4 +1,8 @@
 ```
+self?.showOkButtonPopup(title: "탈퇴완료", msg: "탈퇴가 완료되었습니다.\n그동안 트래블월렛을 이용해 주셔서 감사합니다.", handler: {
+                    self?.goSignup()
+                })
+
 let message = “4043 1710 2843 4577” //1
 guard let messageData = message.data(using: String.Encoding.utf8) else {
 print(“Bad message to encrypt”)
