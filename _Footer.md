@@ -1,4 +1,7 @@
 ```
+
+https://tw2-card-issuance-api-dev.t-wal.com/docs/swagger-ui/index.html#/%EC%B9%B4%EB%93%9C/selfRegister
+
 self?.showOkButtonPopup(title: "탈퇴완료", msg: "탈퇴가 완료되었습니다.\n그동안 트래블월렛을 이용해 주셔서 감사합니다.", handler: {
                     self?.goSignup()
                 })
