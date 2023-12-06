@@ -1,4 +1,9 @@
 ```
+
+Mobile-S-012
+
+00008101-001235210E50001E
+
 [본인인증-가입] AccountAuthSMSVerificationReactor
 - gender.decrypted: 성별
 - token.decrypted: 토큰
