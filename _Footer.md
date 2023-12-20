@@ -1,5 +1,7 @@
 ```
 
+https://travel-wallet-help.oopy.io/rewards 
+
 Ⓓⓔⓥ Ⓑⓔⓣⓐ
 [본인인증-가입] AccountAuthSMSVerificationReactor
 - gender.decrypted: 성별
