@@ -1,5 +1,16 @@
 ```
 
+landingURL
+"http://wooricard-ad.com/travelwalletwrcard?canvasser=88930082&utm_source=travelwalle[…]_medium=in_app&utm_campaign=credit&utm_content=in_app_banner"
+
+iOS에서 url Encoding처리 후
+"http://wooricard-ad.com/travelwalletwrcard?canvasser=88930082&utm_source=travelwalle%5B%E2%80%A6%5D_medium=in_app&utm_campaign=credit&utm_content=in_app_banner"
+
+서버에서 제대로 내려줘야할듯, 앱에서 url encoding하면 문제가 발생함 > 애플에서 #abc와 같이 이벤트 체킹을 하려고햇으나 url인코딩이 되며 #abc가 변형되며 제대로 수집이 불가능했음
+
+
+
+
 https%3A//travel-wallet-help.oopy.io/f39e6dd3-c21b-4b36-bd19-838cb9f03420
 
 https%3A//www.acedirect.co.kr/jsp/directM/travel/travelwallet.jsp?utm_source%3Dtravelwallet%26utm_medium%3Daffiliate%26utm_campaign%3Dota_travelwallet
