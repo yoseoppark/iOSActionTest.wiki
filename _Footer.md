@@ -1,4 +1,16 @@
 ```
+
+func scrollViewDidEndDecelerating(_ scrollView: UIScrollView) {
+    let count = items.count
+    
+    if scrollView.contentOffset.x == 0 {
+      scrollView.setContentOffset(.init(x: Metric.cellWidth * Double(count-2), y: scrollView.contentOffset.y), animated: false)
+    }
+    if scrollView.contentOffset.x == Double(count-1) * Metric.cellWidth {
+      scrollView.setContentOffset(.init(x: Metric.cellWidth, y: scrollView.contentOffset.y), animated: false)
+    }
+  }
+
 ------------------- ✅ Response Success ✅ -------------------
     ✔︎ [200] http://test-dev.travel-wallet.com/api/v1/travel/summary?uuid=EE5E1E51-05FF-4AD0-80AD-5DF1240FF16B
     ✔︎ API: /api/v1/travel/summary
