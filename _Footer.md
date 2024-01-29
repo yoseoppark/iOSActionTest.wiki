@@ -1,5 +1,18 @@
 ```
-https://ec.aceinsurance.co.kr/jsp/b2cPI/index.jsp?groupCode=TWALLET_O&registerId=uuiEZeQLoJDRT1Fnemi6cg%3D%3D
+국내라운지 : https://thelounge.page.link/UvTx
+전세계라운지 : https://thelounge.page.link/NzFg
+k공항리무진 : https://thelounge.page.link/HjsK
+공항 다이닝 : https://thelounge.page.link/b9Tr
+	
+[호텔] 아고다
+https://www.agoda.com/travelwallet
+[보험] CHUBB
+https://ec.aceinsurance.co.kr/jsp/b2cPI/index.jsp?groupCode=TWALLET_O&registerId=I583b0tJ5%2BJlZGGS1tflRw%3D%3D
+[통신] 도시락
+https://ap.wifidosirak.com/ApIntro.aspx?travel-wallet
+[렌트카] 카모아
+https://carmore.kr/home/?utm_source=travelwallet&utm_medium=affiliate&utm_campaign=outlink&utm_content=202401
+
 
 #TravelWallet
 ##Appdelegate
