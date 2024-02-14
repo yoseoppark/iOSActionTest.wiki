@@ -1,4 +1,7 @@
 ```
+
+[7AFCB325-21D2-4B2E-A45C-C0F0B577BA59](https://app.travel-wallet.com/api/v4/advertisement/campaign?inventory_id=PAY_MAIN&uuid=7AFCB325-21D2-4B2E-A45C-C0F0B577BA59)
+
 1. API버전 업데이트 (v4 -> v5)
 api/v5/promotion/contents
 api/v5/promotion/categories
