@@ -1,43 +1,35 @@
 ```
 
-/* Camera 권한 체크 */
-- (void)checkCameraPermission {
-    AVAuthorizationStatus permission = [AVCaptureDevice authorizationStatusForMediaType:AVMediaTypeVideo];
-    switch (permission) {
-        case AVAuthorizationStatusAuthorized: {
-            dispatch_async(dispatch_get_main_queue(), ^{
-                [self loadWebView];
-            });
-            break;
+// Camera 권한 체크
+func checkCameraPermission() {
+    let permission = AVCaptureDevice.authorizationStatus(for: .video)
+    switch permission {
+    case .authorized:
+        DispatchQueue.main.async {
+            self.loadWebView()
         }
-        case AVAuthorizationStatusDenied: {
-            UIAlertController *alert = [UIAlertController alertControllerWithTitle:@"카메라 권한 필요"
-                                                                           message:@"설정 > 개인 정보 보호 > 카메라에서 권한을 변경하실 수 있습니다."
-                                                                    preferredStyle:UIAlertControllerStyleAlert];
-            UIAlertAction *okAction = [UIAlertAction actionWithTitle:@"OK" style:UIAlertActionStyleDefault handler:nil];
-            [alert addAction:okAction];
-            [self presentViewController:alert animated:NO completion:nil];
-            break;
-        }
-        case AVAuthorizationStatusNotDetermined: {
-            // 권한 요청
-            [AVCaptureDevice requestAccessForMediaType:AVMediaTypeVideo completionHandler:^(BOOL granted) {
-                if (granted) {
-                    dispatch_async(dispatch_get_main_queue(), ^{
-                        [self loadWebView];
-                    });
-                } else {
-                    NSLog(@"권한이 거부되었습니다.");
-                    [self.navigationController popViewControllerAnimated:YES];
+    case .denied:
+        let alert = UIAlertController(title: "카메라 권한 필요", message: "설정 > 개인 정보 보호 > 카메라에서 권한을 변경하실 수 있습니다.", preferredStyle: .alert)
+        let okAction = UIAlertAction(title: "OK", style: .default, handler: nil)
+        alert.addAction(okAction)
+        self.present(alert, animated: false, completion: nil)
+    case .notDetermined:
+        // 권한 요청
+        AVCaptureDevice.requestAccess(for: .video) { granted in
+            if granted {
+                DispatchQueue.main.async {
+                    self.loadWebView()
                 }
-            }];
-            break;
+            } else {
+                print("권한이 거부되었습니다.")
+                self.navigationController?.popViewController(animated: true)
+            }
         }
-        default:
-            NSLog(@"Permission = %ld", permission);
-            break;
+    default:
+        print("Permission = \(permission.rawValue)")
     }
 }
+
 
 
 https://thelounge.page.link/UvTx
