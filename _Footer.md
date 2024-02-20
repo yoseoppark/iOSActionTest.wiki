@@ -1,5 +1,7 @@
 ```
 
+FPkTBd3S/mM2tyo4nq9tGPbJHCSb7FLkpOlcbC6KaOLjjMp4L9uLuB q7d6M+donwl2rYggY+qU6UatDm+qeggOl6+sQ4NY0PWStuI20YyvAx M7A0=
+
 [7AFCB325-21D2-4B2E-A45C-C0F0B577BA59](https://app.travel-wallet.com/api/v4/advertisement/campaign?inventory_id=PAY_MAIN&uuid=7AFCB325-21D2-4B2E-A45C-C0F0B577BA59)
 
 1. API버전 업데이트 (v4 -> v5)
