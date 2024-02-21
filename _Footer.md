@@ -1,9 +1,5 @@
 ```
-"ocr_origin_image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQIAOwA7AAD...생략...",
-        "ocr_masking_image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQIAOwA7AAD...생략...",
-        "ocr_face_image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQIAOwA7AAD...생략...",
-        "ssa_mode": true
-            "id_truth_retry_count": 0
+FPkTBiQYFtamvZBuLs6JTqd1V9/YC/82hbK8OLggystX1tdRwkkTTIxW3Vc0eLmeFo84iGthJlh7fHwuwroHbUPoZ2Lwi0plsafs1wwuvd9lbZBU=
 
 https://thelounge.page.link/UvTx
 
