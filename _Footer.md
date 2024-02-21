@@ -1,21 +1,8 @@
 ```
-"complete": "true",
-            "result_scan_type": "5-1",
-            "name": "HONG USEB",
-            "jumin": "123456-1234567",
-            "issued_date": "2011.1.1",
-            "nationality": "REPUBLIC OF UTOPIA",
-            "visa_type": "D-8",
-            "name_kor": "",
-            "color_point": "6.855603",
-            "found_face": "0.945227",
-            "found_eye": "2.882047",
-            "specular_ratio": "0.000028",
-            "start_time": "-1433900796",
-            "end_time": "-1433900301",
-            "masked_jumin": "1234561******",
-            "fd_confidence": "0.000",
-            "id_truth": "FAKE",
+"ocr_origin_image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQIAOwA7AAD...생략...",
+        "ocr_masking_image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQIAOwA7AAD...생략...",
+        "ocr_face_image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQIAOwA7AAD...생략...",
+        "ssa_mode": true
             "id_truth_retry_count": 0
 
 https://thelounge.page.link/UvTx
