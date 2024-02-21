@@ -1,61 +1,22 @@
 ```
-1. 
-{   
-    "result": "success",
-    "review_result": {
-        "ocr_type": "idcard-ssa",             
-        "ocr_result": {
-            "complete": "true",
-            "result_scan_type": "1",          
-            "name": "김유스비",               
-            "jumin": "9602011234567",       
-            "issued_date": "2018.01.28",       
-            "region": "서울특별시 마포구청장", 
-            "overseas_resident": "false",                 
-            "masked_jumin": "960201-1******",
-            "id_truth": "FAKE", // "FAKE", "REAL"
-            "id_truth_retry_count": 0,
-            "birth": "960201"      
-        },
-        "ocr_origin_image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQIAOwA7AAD...생략...",
-        "ocr_masking_image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQIAOwA7AAD...생략...",
-        "ocr_face_image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQIAOwA7AAD...생략..."
-    }
-}
-
-
-2.
-{
-    "result": "success",
-        "review_result": {
-            "ocr_type": "idcard-ssa",
-            "ocr_result": {
-                "complete": "true",
-                "result_scan_type": "2",
-                "name": "김유스비",
-                "jumin": "9209091234567",
-                "driver_number": "11-19-174133-01",
-                "issued_date": "2019.01.01",
-                "region": "서울남부경찰청장",
-                "driver_serial": "",
-                "driver_type": "1종보통",
-                "start_time": "863356794",
-                "end_time": "863358904",
-                "aptitude_test_date_start": "",
-                "aptitude_test_date_end": "",
-                "masked_jumin": "920909-1******",
-                "masked_driver_number": "11-19-******-**",
-                "id_truth": "FAKE",
-                "birth": "920909",
-                "is_old_format_driver_number": false
-            }
-            "ocr_origin_image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQIAOwA7AAD...생략...",
-            "ocr_masking_image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQIAOwA7AAD...생략...",
-            "ocr_face_image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQIAOwA7AAD...생략...",
-            "ssa_mode": true
-        }
-    }
-}
+"complete": "true",
+            "result_scan_type": "5-1",
+            "name": "HONG USEB",
+            "jumin": "123456-1234567",
+            "issued_date": "2011.1.1",
+            "nationality": "REPUBLIC OF UTOPIA",
+            "visa_type": "D-8",
+            "name_kor": "",
+            "color_point": "6.855603",
+            "found_face": "0.945227",
+            "found_eye": "2.882047",
+            "specular_ratio": "0.000028",
+            "start_time": "-1433900796",
+            "end_time": "-1433900301",
+            "masked_jumin": "1234561******",
+            "fd_confidence": "0.000",
+            "id_truth": "FAKE",
+            "id_truth_retry_count": 0
 
 https://thelounge.page.link/UvTx
 
