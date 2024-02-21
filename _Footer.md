@@ -1,76 +1,61 @@
 ```
-// MARK: - Welcome
-struct Welcome: Codable {
-    let result: String
-    let reviewResult: ReviewResult
-
-    enum CodingKeys: String, CodingKey {
-        case result
-        case reviewResult = "review_result"
-    }
-}
-
-// MARK: - ReviewResult
-struct ReviewResult: Codable {
-    let ocrType: String
-    let ocrResult: OcrResult
-    let ocrOriginImage, ocrMaskingImage, ocrFaceImage: String
-    let maskInfo: MaskInfo
-    let ssaMode: Bool
-
-    enum CodingKeys: String, CodingKey {
-        case ocrType = "ocr_type"
-        case ocrResult = "ocr_result"
-        case ocrOriginImage = "ocr_origin_image"
-        case ocrMaskingImage = "ocr_masking_image"
-        case ocrFaceImage = "ocr_face_image"
-        case maskInfo
-        case ssaMode = "ssa_mode"
-    }
-}
-
-// MARK: - MaskInfo
-struct MaskInfo: Codable {
-    let type, rectIDNumber, rectIDIssueDate: String
-
-    enum CodingKeys: String, CodingKey {
-        case type
-        case rectIDNumber = "rect_id_number"
-        case rectIDIssueDate = "rect_id_issue_date"
-    }
-}
-
-// MARK: - OcrResult
-struct OcrResult: Codable {
-    let complete, resultScanType, name, jumin: String
-    let issuedDate, region, overseasResident, colorPoint: String
-    let foundFace, foundEye, specularRatio, startTime: String
-    let endTime, maskedJumin, fdConfidence, idTruth: String
-    let idTruthRetryCount: Int
-    let birth: String
-
-    enum CodingKeys: String, CodingKey {
-        case complete
-        case resultScanType = "result_scan_type"
-        case name, jumin
-        case issuedDate = "issued_date"
-        case region
-        case overseasResident = "overseas_resident"
-        case colorPoint = "color_point"
-        case foundFace = "found_face"
-        case foundEye = "found_eye"
-        case specularRatio = "specular_ratio"
-        case startTime = "start_time"
-        case endTime = "end_time"
-        case maskedJumin = "masked_jumin"
-        case fdConfidence = "fd_confidence"
-        case idTruth = "id_truth"
-        case idTruthRetryCount = "id_truth_retry_count"
-        case birth
+1. 
+{   
+    "result": "success",
+    "review_result": {
+        "ocr_type": "idcard-ssa",             
+        "ocr_result": {
+            "complete": "true",
+            "result_scan_type": "1",          
+            "name": "김유스비",               
+            "jumin": "9602011234567",       
+            "issued_date": "2018.01.28",       
+            "region": "서울특별시 마포구청장", 
+            "overseas_resident": "false",                 
+            "masked_jumin": "960201-1******",
+            "id_truth": "FAKE", // "FAKE", "REAL"
+            "id_truth_retry_count": 0,
+            "birth": "960201"      
+        },
+        "ocr_origin_image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQIAOwA7AAD...생략...",
+        "ocr_masking_image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQIAOwA7AAD...생략...",
+        "ocr_face_image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQIAOwA7AAD...생략..."
     }
 }
 
 
+2.
+{
+    "result": "success",
+        "review_result": {
+            "ocr_type": "idcard-ssa",
+            "ocr_result": {
+                "complete": "true",
+                "result_scan_type": "2",
+                "name": "김유스비",
+                "jumin": "9209091234567",
+                "driver_number": "11-19-174133-01",
+                "issued_date": "2019.01.01",
+                "region": "서울남부경찰청장",
+                "driver_serial": "",
+                "driver_type": "1종보통",
+                "start_time": "863356794",
+                "end_time": "863358904",
+                "aptitude_test_date_start": "",
+                "aptitude_test_date_end": "",
+                "masked_jumin": "920909-1******",
+                "masked_driver_number": "11-19-******-**",
+                "id_truth": "FAKE",
+                "birth": "920909",
+                "is_old_format_driver_number": false
+            }
+            "ocr_origin_image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQIAOwA7AAD...생략...",
+            "ocr_masking_image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQIAOwA7AAD...생략...",
+            "ocr_face_image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQIAOwA7AAD...생략...",
+            "ssa_mode": true
+        }
+    }
+}
 
 https://thelounge.page.link/UvTx
 
