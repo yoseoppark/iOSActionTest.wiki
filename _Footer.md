@@ -1,32 +1,72 @@
 ```
+// MARK: - Welcome
+struct Welcome: Codable {
+    let result: String
+    let reviewResult: ReviewResult
 
-// Camera 권한 체크
-func checkCameraPermission() {
-    let permission = AVCaptureDevice.authorizationStatus(for: .video)
-    switch permission {
-    case .authorized:
-        DispatchQueue.main.async {
-            self.loadWebView()
-        }
-    case .denied:
-        let alert = UIAlertController(title: "카메라 권한 필요", message: "설정 > 개인 정보 보호 > 카메라에서 권한을 변경하실 수 있습니다.", preferredStyle: .alert)
-        let okAction = UIAlertAction(title: "OK", style: .default, handler: nil)
-        alert.addAction(okAction)
-        self.present(alert, animated: false, completion: nil)
-    case .notDetermined:
-        // 권한 요청
-        AVCaptureDevice.requestAccess(for: .video) { granted in
-            if granted {
-                DispatchQueue.main.async {
-                    self.loadWebView()
-                }
-            } else {
-                print("권한이 거부되었습니다.")
-                self.navigationController?.popViewController(animated: true)
-            }
-        }
-    default:
-        print("Permission = \(permission.rawValue)")
+    enum CodingKeys: String, CodingKey {
+        case result
+        case reviewResult = "review_result"
+    }
+}
+
+// MARK: - ReviewResult
+struct ReviewResult: Codable {
+    let ocrType: String
+    let ocrResult: OcrResult
+    let ocrOriginImage, ocrMaskingImage, ocrFaceImage: String
+    let maskInfo: MaskInfo
+    let ssaMode: Bool
+
+    enum CodingKeys: String, CodingKey {
+        case ocrType = "ocr_type"
+        case ocrResult = "ocr_result"
+        case ocrOriginImage = "ocr_origin_image"
+        case ocrMaskingImage = "ocr_masking_image"
+        case ocrFaceImage = "ocr_face_image"
+        case maskInfo
+        case ssaMode = "ssa_mode"
+    }
+}
+
+// MARK: - MaskInfo
+struct MaskInfo: Codable {
+    let type, rectIDNumber, rectIDIssueDate: String
+
+    enum CodingKeys: String, CodingKey {
+        case type
+        case rectIDNumber = "rect_id_number"
+        case rectIDIssueDate = "rect_id_issue_date"
+    }
+}
+
+// MARK: - OcrResult
+struct OcrResult: Codable {
+    let complete, resultScanType, name, jumin: String
+    let issuedDate, region, overseasResident, colorPoint: String
+    let foundFace, foundEye, specularRatio, startTime: String
+    let endTime, maskedJumin, fdConfidence, idTruth: String
+    let idTruthRetryCount: Int
+    let birth: String
+
+    enum CodingKeys: String, CodingKey {
+        case complete
+        case resultScanType = "result_scan_type"
+        case name, jumin
+        case issuedDate = "issued_date"
+        case region
+        case overseasResident = "overseas_resident"
+        case colorPoint = "color_point"
+        case foundFace = "found_face"
+        case foundEye = "found_eye"
+        case specularRatio = "specular_ratio"
+        case startTime = "start_time"
+        case endTime = "end_time"
+        case maskedJumin = "masked_jumin"
+        case fdConfidence = "fd_confidence"
+        case idTruth = "id_truth"
+        case idTruthRetryCount = "id_truth_retry_count"
+        case birth
     }
 }
 
