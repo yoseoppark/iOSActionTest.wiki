@@ -1,6 +1,7 @@
 ```
 
-
+// 에러처리 문구
+            // 신분증 진위 여부를 판단할 수 없습니다. 다시 시도해주시기 바랍니다.
 
 [7AFCB325-21D2-4B2E-A45C-C0F0B577BA59](https://app.travel-wallet.com/api/v4/advertisement/campaign?inventory_id=PAY_MAIN&uuid=7AFCB325-21D2-4B2E-A45C-C0F0B577BA59)
 
