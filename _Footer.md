@@ -1,4 +1,6 @@
 ```
+https://kko.to/XTgjMsxnE7
+
 isInHouseLogEnabled
 
 // 에러처리 문구
