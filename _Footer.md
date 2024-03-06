@@ -1,5 +1,12 @@
 ```
-https://kko.to/XTgjMsxnE7
+1. 외화간 환전
+- v4/users/{}/card_wallets/exchange
+2. 충전
+- v4/users/{}/card_wallets/{currency}/charge
+3. 환불
+- v4/users/{}/card_wallets/{currency}/refund
+4.5. WUAPI 2건
+
 
 isInHouseLogEnabled
 
