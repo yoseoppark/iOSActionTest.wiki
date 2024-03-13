@@ -1,5 +1,14 @@
 ```
+extension UITextView {    
+    func makeBold(originalText: String, boldText: String) {
 
+        let attributedOriginalText = NSMutableAttributedString(string: originalText)
+        let boldRange = attributedOriginalText.mutableString.range(of: boldText)
+
+        attributedOriginalText.addAttribute(NSAttributedString.Key.font, value: UIFont.boldSystemFont(ofSize: 13), range: boldRange)
+        self.attributedText = attributedOriginalText
+    }
+}
 Dev: [https://web-contents-dev.travel-wallet.com/krw-landing-2024](https://web-contents.travel-wallet.com/krw-landing-2024)
 
 운영: https://web-contents.travel-wallet.com/krw-landing-2024
