@@ -1,14 +1,20 @@
 ```
-extension UITextView {    
-    func makeBold(originalText: String, boldText: String) {
+func add(_ child: UIViewController, frame: CGRect? = nil) {
+        addChild(child)
 
-        let attributedOriginalText = NSMutableAttributedString(string: originalText)
-        let boldRange = attributedOriginalText.mutableString.range(of: boldText)
+        if let frame = frame {
+            child.view.frame = frame
+        }
 
-        attributedOriginalText.addAttribute(NSAttributedString.Key.font, value: UIFont.boldSystemFont(ofSize: 13), range: boldRange)
-        self.attributedText = attributedOriginalText
+        view.addSubview(child.view)
+        child.didMove(toParent: self)
     }
-}
+
+    func remove() {
+        willMove(toParent: nil)
+        view.removeFromSuperview()
+        removeFromParent()
+    }
 Dev: [https://web-contents-dev.travel-wallet.com/krw-landing-2024](https://web-contents.travel-wallet.com/krw-landing-2024)
 
 운영: https://web-contents.travel-wallet.com/krw-landing-2024
