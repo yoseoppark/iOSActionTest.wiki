@@ -1,4 +1,9 @@
 ```
+https://www.dpreview.com/sample-galleries/1330372094/fujifilm-x-a3-samples
+https://www.google.com/url?sa=i&url=https%3A%2F%2Fpixabay.com%2Fimages%2Fsearch%2Fsample%2F&psig=AOvVaw1t8mmsj0XZiw8XrXLyGz_S&ust=1712649610105000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCIiJv46TsoUDFQAAAAAdAAAAABAS
+https://images.pexels.com/photos/8532827/pexels-photo-8532827.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2
+https://images.pexels.com/photos/2280547/pexels-photo-2280547.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2
+
 lazy var imageScrollView = UIScrollView().then {
     $0.translatesAutoresizingMaskIntoConstraints = false
     $0.isPagingEnabled = true
