@@ -1,6 +1,7 @@
 ```
-https://www.dpreview.com/sample-galleries/1330372094/fujifilm-x-a3-samples
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fpixabay.com%2Fimages%2Fsearch%2Fsample%2F&psig=AOvVaw1t8mmsj0XZiw8XrXLyGz_S&ust=1712649610105000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCIiJv46TsoUDFQAAAAAdAAAAABAS
+https://images.pexels.com/photos/2280549/pexels-photo-2280549.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2
+https://images.pexels.com/photos/34299/herbs-flavoring-seasoning-cooking.jpg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2
+https://images.pexels.com/photos/3938022/pexels-photo-3938022.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2
 https://images.pexels.com/photos/8532827/pexels-photo-8532827.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2
 https://images.pexels.com/photos/2280547/pexels-photo-2280547.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2
 
