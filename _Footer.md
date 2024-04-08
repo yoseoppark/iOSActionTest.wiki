@@ -1,9 +1,5 @@
 ```
-https://images.pexels.com/photos/2280549/pexels-photo-2280549.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2
-https://images.pexels.com/photos/34299/herbs-flavoring-seasoning-cooking.jpg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2
-https://images.pexels.com/photos/3938022/pexels-photo-3938022.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2
-https://images.pexels.com/photos/8532827/pexels-photo-8532827.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2
-https://images.pexels.com/photos/2280547/pexels-photo-2280547.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2
+37.504487 / 경도(Longitude) : 127.048957
 
 lazy var imageScrollView = UIScrollView().then {
     $0.translatesAutoresizingMaskIntoConstraints = false
