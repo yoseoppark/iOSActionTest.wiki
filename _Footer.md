@@ -1,5 +1,7 @@
 ```
 
+window.webkit.messageHandlers.changePositionByPlaceId.postMessage(‘ChIJgUbEo8cfqokR5lP9_Wh_DaM’);
+
 Cannot launch '/private/var/containers/Bundle/Application/6E965F42-BD80-450D-A1B5-3A6A2D6DF421/TestDev.app': failed to get the task for process -1
 
 Previous preparation error: The developer disk image could not be mounted on this device.. A networking error occurred.
