@@ -1,4 +1,7 @@
 ```
+
+Previous preparation error: The developer disk image could not be mounted on this device.. A networking error occurred.
+
 "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2023/06/12/fe441b4a-fbdf-4594-a86d-8b8b2b64d85c.jpeg",
 "https://dimg.donga.com/wps/NEWS/IMAGE/2023/12/23/122755216.2.jpg",
 "https://img.etoday.co.kr/pto_db/2023/06/20230612091601_1893880_600_748.jpg",
