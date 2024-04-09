@@ -1,5 +1,7 @@
 ```
 
+Cannot launch '/private/var/containers/Bundle/Application/6E965F42-BD80-450D-A1B5-3A6A2D6DF421/TestDev.app': failed to get the task for process -1
+
 Previous preparation error: The developer disk image could not be mounted on this device.. A networking error occurred.
 
 "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2023/06/12/fe441b4a-fbdf-4594-a86d-8b8b2b64d85c.jpeg",
