@@ -1,5 +1,13 @@
 ```
-·
+
+
+위치기반서비스 이용약관 URL
+운영 - https://www.travel-wallet.com/docs/location_service_terms
+개발 - https://web-test.t-wal.com/docs/location_service_terms
+커뮤니티서비스 이용약관 URL
+운영 - https://www.travel-wallet.com/docs/community_service_terms
+개발 - https://web-test.t-wal.com/docs/community_service_terms
+
 
 error: Optional(Error Domain=WKErrorDomain Code=4 "JavaScript 예외가 발생했습니다" UserInfo={WKJavaScriptExceptionLineNumber=1, WKJavaScriptExceptionMessage=TypeError: undefined is not an object (evaluating 'window.webkit.messageHandlers.changePositionByLatLng.postMessage'), WKJavaScriptExceptionColumnNumber=53, WKJavaScriptExceptionSourceURL=https://web-contents-dev.t-wal.com/map/view, NSLocalizedDescription=JavaScript 예외가 발생했습니다})
 
