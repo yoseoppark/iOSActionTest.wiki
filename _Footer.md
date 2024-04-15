@@ -1,5 +1,5 @@
 ```
-
+•
 
 위치기반서비스 이용약관 URL
 운영 - https://www.travel-wallet.com/docs/location_service_terms
