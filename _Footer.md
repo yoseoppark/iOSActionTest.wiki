@@ -1,4 +1,31 @@
 ```
+http://test.travel-wallet.com/api/v4/users/296/wallet-histories?end_date=2024-04-15&limit=10&order_type=LATEST&start_date=2023-04-16&transfer_type%5B%5D=ALL&uuid=A4E06A17-3952-4D55-9EC5-0631FC5D6ECD
+    ✔︎ API: /api/v4/users/296/wallet-histories
+	✔︎ Response Header: 
+		Date: Tue, 16 Apr 2024 01:42:59 GMT
+		Status: 200 OK
+		Content-Type: application/json; charset=utf-8
+		X-Content-Type-Options: nosniff
+		X-XSS-Protection: 1; mode=block
+		X-Download-Options: noopen
+		Cache-Control: max-age=0, private, must-revalidate
+		Referrer-Policy: strict-origin-when-cross-origin
+		X-Request-Id: 24cbdbbe-a223-4599-aac4-e3b8123fe3c3
+		Connection: keep-alive
+		Etag: W/"c8649ca7637f1b7c2d026cc8a1321355"
+		X-Frame-Options: SAMEORIGIN
+		X-Permitted-Cross-Domain-Policies: none
+		Transfer-Encoding: Identity
+		Vary: Origin
+		Content-Encoding: gzip
+		X-Runtime: 0.041094
+	✔︎ Response Data:
+		{
+  "code" : 3000,
+  "message" : "기간은 1년 미만으로만 조회가 가능합니다."
+}
+
+
 •
 
 위치기반서비스 이용약관 URL
