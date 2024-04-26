@@ -1,5 +1,7 @@
 ```
 
+tableView.contentOffset.y >= (tableView.contentSize.height - tableView.frame.size.height) 
+
 "ChIJiRwyx9RZwokRlazdP3HDhSQ"
 
 extension String {
