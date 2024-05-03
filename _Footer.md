@@ -1,5 +1,21 @@
 ```
 
+"address_info" : {
+    "address" : "서울 마포구 하늘공원로 95 탐방객안내소",
+    "address_detail" : "12동",
+    "address_type" : "R",
+    "zip_code" : "03900"
+  },
+  "card_terms_agreement" : true,
+  "fintech_num" : "120211214688932213053999",
+  "immigration_inquiry_agreement" : true,
+  "location_terms_agreement" : true,
+  "password" : "RquUQ94JnWTUH+BUzetiYQ==$aNc2nMsz1bsvk4U1TQ2cXg==$VchoTdGtCDyRJ8KVi5\/6dg==$aNc2nMsz1bsvk4U1TQ2cXg==$VchoTdGtCDyRJ8KVi5\/6dg==",
+  "personal_info_agreement" : true,
+  "place_type" : "HOME"
+
+
+
 tableView.contentOffset.y >= (tableView.contentSize.height - tableView.frame.size.height) 
 
 "ChIJiRwyx9RZwokRlazdP3HDhSQ"
