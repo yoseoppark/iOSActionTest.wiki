@@ -1,4 +1,57 @@
 ```
+------------------- ⭐️ Request ⭐️ -------------------
+    ✔︎ [POST] http://test-dev.travel-wallet.com/api/v6/users/296/cards/ic
+    ✔︎ API: /api/v6/users/296/cards/ic
+	✔︎ Request Header: 
+		tw-client-app-version: 2.25.0
+		tw-client-device: iPhone 15
+		Authorization: Bearer BiY7yBpn8UseMCbheMrLxc6F
+		tw-client-uuid: 273AC3A1-B5F7-4790-827D-698B1F9C344B
+		Content-Type: application/json
+		tw-client-os-version: 17.0.2
+		tw-client-os: ios
+	✔︎ Request Data:
+		{
+  "card_terms_agreement" : true,
+  "fintech_num" : "120211214688932223780631",
+  "immigration_inquiry_agreement" : true,
+  "location_terms_agreement" : true,
+  "password" : "dAaTaDGdsqlDDnaYi+Lm2g==$fnlqH9QyMjY1lmK+QwqQLA==$txZ9lO2ySC\/hGP5fclzc5w==$fnlqH9QyMjY1lmK+QwqQLA==$txZ9lO2ySC\/hGP5fclzc5w==",
+  "personal_info_agreement" : true,
+  "place_type" : "SPOT",
+  "spot_code" : "52"
+}
+
+
+------------------- ✅ Response Success ✅ -------------------
+    ✔︎ [200] http://test-dev.travel-wallet.com/api/v6/users/296/cards/ic
+    ✔︎ API: /api/v6/users/296/cards/ic
+	✔︎ Response Header: 
+		X-Runtime: 0.358767
+		Content-Encoding: gzip
+		Referrer-Policy: strict-origin-when-cross-origin
+		X-MiniProfiler-Ids: y0wbc5ymxautzvhy7m58,fhpanjm1j682lnd4ihlw,9jn5mnothhjdki3omrqn,npo2ubi94fv36suubeil,dvc72vmxlgj9dnr3auw3,b7d6114gqk258169oalv,g54kew0ujexrki1o8xkq,2pcdg08mrvlwkjmjmv0d,dcoe0abr8g00rcl9c7ay,vezj91hiqn1tex9vn50w,93rdzb7f0j312d528w0p,nhk03d26i7u2e1xe0mui,pp7spa5ahbkekqe087mf,rkvuoi1v4cd728mogglj,41lo8iny76lt23p9qxm,5jlvnsobxu3iqg3fc120,kktzcwzzbg3pmjiy1v19,su667rf8bqj99ok0g9ok,2fam3cundpnyfu53p91a,pftsnhqkae8sxfqduaac
+		Set-Cookie: __profilin=p%3Dt; path=/; HttpOnly; SameSite=Lax
+		X-Download-Options: noopen
+		Status: 200 OK
+		X-Permitted-Cross-Domain-Policies: none
+		Content-Type: application/json; charset=utf-8
+		Transfer-Encoding: Identity
+		Date: Tue, 14 May 2024 07:51:39 GMT
+		Vary: Accept, Origin
+		X-Content-Type-Options: nosniff
+		X-XSS-Protection: 1; mode=block
+		X-Frame-Options: SAMEORIGIN
+		X-Request-Id: 4850849a-5e6b-4990-94f2-54414d5e205a
+		X-MiniProfiler-Original-Cache-Control: max-age=0, private, must-revalidate
+		Cache-Control: no-store, must-revalidate, private, max-age=0
+		Connection: keep-alive
+	✔︎ Response Data:
+		{
+  "code" : 3000,
+  "message" : "비정상적인 타입입니다."
+}
+
 
 "address_info" : {
     "address" : "서울 마포구 하늘공원로 95 탐방객안내소",
