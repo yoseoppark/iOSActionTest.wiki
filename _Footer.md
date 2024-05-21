@@ -1,4 +1,6 @@
 ```
+
+nicknameChangePeriod
 ------------------- ⭐️ Request ⭐️ -------------------
     ✔︎ [POST] http://test-dev.travel-wallet.com/api/v6/users/296/cards/ic
     ✔︎ API: /api/v6/users/296/cards/ic
