@@ -1,5 +1,61 @@
 ```
 
+
+프로필 조회	V1.0	소셜,프로필	GET	/api/social/v1.0/users/{target_user_id}/profiles
+프로필 간편 조회	V1.0	소셜,프로필	GET	/api/social/v1.0/users/{target_user_id}/simple-profiles
+닉네임 유효성 확인	V1.0	소셜,프로필	GET	/api/social/v1.0/users/check-nicknames?nickname={nickname}
+가맹점 평가 작성	V1.0	가맹점 평가,소셜	POST	/api/social/v1.0/merchants/reviews
+가맹점 평가 작성	V1.0	가맹점 평가,소셜	PUT	/api/social/v1.0/merchants/reviews/{review_id}
+가맹점 평가 상세 조회	V1.0	가맹점 평가,소셜,프로필	GET	/api/social/v1.0/merchants/reviews/{review_id}
+가맹점 평가 목록 조회	V1.0	가맹점 평가,소셜,프로필	GET	/api/social/v1.0/users/{target_user_id}/merchants/reviews
+가맹점 카테고리 조회	V1.0	가맹점 평가,소셜	GET	/api/social/v1.0/merchants/categories
+가맹점 정보 조회	V1.0	가맹점 평가,소셜,이용내역	GET	/api/social/v1.0/merchants/search?wallet_history_id={wallet_history_id}
+전체 게시글 전체 조회	V1.0	소셜,전체	GET	/api/social/v1.0/posts
+모임 게시글 작성	V1.0	모임게시글,소셜	POST	/api/social/v1.0/group-posts
+모임 게시글 상세 조회	V1.0	모임게시글,소셜	GET	/api/social/v1.0/group-posts/{post_id}
+모임 게시글 수정	V1.0	모임게시글,소셜	PUT	/api/social/v1.0/group-posts/{post_id}
+모임 게시글 삭제	V1.0	모임게시글,소셜	DELETE	/api/social/v1.0/group-posts/{post_id}
+모임 게시글 카테고리 조회	V1.0	모임게시글,소셜	GET	/api/social/v1.0/group-posts/categories
+모임 게시글 지역/도시 정보 조회	V1.0	모임게시글,소셜	GET	/api/social/v1.0/group-posts/cities
+첨부 이미지 업로드 URL 가져오기	V1.0	모임게시글,소셜,프로필	POST	/api/drive/v1.0/images/generate-upload-url
+게시글 댓글 조회	V1.0	댓글,모임게시글,소셜	GET	/api/social/v1.0/group-posts/{post_id}/comments
+모임 참여	V1.0	모임,소셜	POST	/api/social/v1.0/groups/{group_id}/members
+모임에서 나가기	V1.0	모임,소셜	DELETE	/api/social/v1.0/groups/{group_id}/members/{user_id}
+모임 상세 조회	V1.0	모임,소셜	GET	/api/social/v1.0/groups/{group_id}
+사용자 차단(#3)	V1.0	모임,소셜	POST	/api/social/v1.0/users-block
+모임 상태 변경	V1.0	모임,소셜	PUT	/api/social/v1.0/groups/{group_id}/status
+댓글 목록 조회	V1.0	댓글,모임게시글,소셜	GET	/api/social/v1.0/group-posts/{post_id}/comments
+댓글 작성	V1.0	댓글,모임게시글,소셜	POST	/api/social/v1.0/group-posts/{post_id}/comments
+댓글 상세 조회	V1.0	댓글,소셜	GET	/api/social/v1.0/comments/{comment_id}
+댓글 수정	V1.0	댓글,소셜	PUT	/api/social/v1.0/comments/{comment_id}
+댓글 삭제	V1.0	댓글,소셜	DELETE	/api/social/v1.0/comments/{comment_id}
+답글 목록 조회	V1.0	답글,소셜	GET	/api/social/v1.0/comments/{comment_id}/replies
+답글 작성	V1.0	답글,소셜	POST	/api/social/v1.0/comments/{comment_id}/replies
+답글 수정	V1.0	답글,소셜	PUT	/api/social/v1.0/replies/{reply_id}
+답글 삭제	V1.0	답글,소셜	DELETE	/api/social/v1.0/replies/{reply_id}
+신고 하기(#3)	V1.0	#3,가맹점 평가,답글,댓글,모임게시글,소셜,신고	POST	/api/social/v1.0/reports
+신고 사유 조회(#3)	V1.0	소셜,신고	GET	/api/social/v1.0/reports/reasons
+N빵 그룹 최대 인원 수 조회(#3)	V1.0	N빵,모임,소셜	GET	/api/payment/v1.0/groups/max-members
+N빵 그룹 생성 및 초대장 보내기(#3)	V1.0	N빵,소셜	POST	/api/payment/v1.0/group-invitations
+N빵 그룹 생성	V1.0	N빵	POST	/api/payment/v1.0/groups
+N빵 그룹 초대하기	V1.0	N빵,대표자	POST	/api/payment/v1.0/groups/{group_id}/invitations
+N빵 결제 그룹 목록 조회	V1.0	N빵,대표자,참여자	GET	/api/payment/v1.0/groups
+N빵 그룹 상세 조회	V1.0	N빵,대표자,참여자	GET	/api/payment/v1.0/groups/{group_id}
+N빵 그룹 수정(내보내기, 활성/비활성)	V1.0	N빵,대표자	PUT	/api/payment/v1.0/groups/{group_id}
+N빵 그룹 참여하기	V1.0	N빵,참여자	POST	/api/payment/v1.0/groups/{group_id}/members
+N빵 그룹 삭제 또는 나가기	V1.0	N빵,참여자	DELETE	/api/payment/v1.0/groups/{group_id}/members
+N빵 그룹 결제 금액 승인하기	V1.0	N빵,참여자	PUT	/api/payment/v1.0/groups/{group_id}/approve
+N빵 그룹 결제 금액 거부하기	V1.0	N빵,참여자	PUT	/api/payment/v1.0/groups/{group_id}/reject
+N빵 그룹 직접 입력 결제 취소하기	V1.0	N빵,대표자,참여자	PUT	/api/payment/v1.0/groups/{group_id}/cancel
+N빵 그룹 직접 입력 결제 상태 조회	V1.0	N빵,대표자,참여자	GET	/api/payment/v1.0/groups/{group_id}/status
+N빵 그룹 직접 입력 승인 요청하기	V1.0	N빵,대표자	POST	/api/payment/v1.0/groups/{group_id}/approval-requests
+N빵 그룹 정보 삭제	V1.0	N빵	DELETE	/api/payment/v1.0/groups/{group_id}
+N빵 그룹 간단 조회	V1.0	N빵	GET	/api/payment/v1.0/groups/{group_id}/simple
+
+
+
+
+
 nicknameChangePeriod
 ------------------- ⭐️ Request ⭐️ -------------------
     ✔︎ [POST] http://test-dev.travel-wallet.com/api/v6/users/296/cards/ic
