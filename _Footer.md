@@ -1,5 +1,14 @@
 ```
 
+private static var formatter: DateComponentsFormatter = {
+        let formatter = DateComponentsFormatter()
+        formatter.unitsStyle = .positional
+        formatter.allowedUnits = [ .hour, .minute, .second ]
+        formatter.zeroFormattingBehavior = [ .pad ]
+        formatter.allowsFractionalUnits = true
+        return formatter
+    }()
+
 class Stopwatch {
     private var startTime: Date?
     private var accumulatedTime:TimeInterval = 0
