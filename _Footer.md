@@ -1,5 +1,10 @@
 ```
 
+원화 이용 약관 동의가 필요합니다.
+    서비스 이용을 위해 약관 동의가 필요합니다.
+    리뷰 작성을 위해 약관 동의가 필요합니다.
+    소셜페이 이용 시 약관 동의가 필요합니다.
+
 private static var formatter: DateComponentsFormatter = {
         let formatter = DateComponentsFormatter()
         formatter.unitsStyle = .positional
