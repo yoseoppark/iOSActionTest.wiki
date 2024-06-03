@@ -1,4 +1,65 @@
 ```
+------------------- ✅ Response Success ✅ -------------------
+    ✔︎ [200] http://test-dev.travel-wallet.com/api/payment/v1.0/groups/724/status
+    ✔︎ API: /api/payment/v1.0/groups/724/status
+	✔︎ Response Header: 
+		Referrer-Policy: strict-origin-when-cross-origin
+		Vary: Accept, Origin
+		Content-Encoding: gzip
+		X-Request-Id: 494e4508-a980-4ccd-8291-e8fe5e460aa7
+		Set-Cookie: __profilin=p%3Dt; path=/; HttpOnly; SameSite=Lax
+		X-MiniProfiler-Original-Cache-Control: max-age=0, private, must-revalidate
+		Date: Mon, 03 Jun 2024 08:18:26 GMT
+		Connection: keep-alive
+		X-Frame-Options: SAMEORIGIN
+		Cache-Control: no-store, must-revalidate, private, max-age=0
+		X-Download-Options: noopen
+		X-Permitted-Cross-Domain-Policies: none
+		Content-Type: application/json; charset=utf-8
+		X-Runtime: 0.164296
+		X-Content-Type-Options: nosniff
+		Transfer-Encoding: Identity
+		Status: 200 OK
+		X-XSS-Protection: 1; mode=block
+		X-MiniProfiler-Ids: gkapgu1u82vrkwzxed8i,vs33x8vy6mvnz116thry,khrdqdp1r452018xp3v7,5wg53bm09kh7i5o8brsy,ev8g7rwpwy3kex77xkc9,5zwr1it2lycl0vntosfk,npdmig8r0gw092wqqm6c,132yxysl3if2c32dqq9e,cieg0dg2nwuq083vt0ns,gl2mhf0jipi3q3pvn4xn,zsdolfhzhxk3b642z77h,9ny5pz8nsukubcgq1x4j,5faptivuyux6ozfn6bal,g0w8hqy9by1hln3k4nqr,kw02weci974gin1gy1x0,bo39jhoouhbriwwhy6j2,ulj8oxnwtk5kvzx7stzz,jo5yc3bjlhi672lb2yzz,cgp4ofqy5qivvxxgahit,aq5j9x7tpssji83fldj3
+	✔︎ Response Data:
+		{
+  "code" : 2000,
+  "data" : {
+    "currency" : "JPY",
+    "expired_at" : "2024-06-03T17:19:49.000+09:00",
+    "id" : 724,
+    "is_active" : true,
+    "is_owner" : true,
+    "max_members" : 8,
+    "members" : [
+      {
+        "amount" : 2,
+        "display_amount" : "2.0 JPY",
+        "id" : 304,
+        "nickname" : null,
+        "profile_image_url" : null,
+        "role" : "MEMBERS",
+        "status" : "WAITING"
+      },
+      {
+        "amount" : 0,
+        "display_amount" : "0.0 JPY",
+        "id" : 296,
+        "nickname" : "박요섭",
+        "profile_image_url" : null,
+        "role" : "OWNER",
+        "status" : "WAITING"
+      }
+    ],
+    "name" : "박요섭240603",
+    "status" : "PENDING"
+  },
+  "message" : "정상"
+}
+
+
+
 pyul-xegk-jwww-xtyn
 
 <?xml version="1.0" encoding="UTF-8"?>
