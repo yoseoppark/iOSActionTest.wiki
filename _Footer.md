@@ -1,4 +1,8 @@
 ```
+curl -X 'POST' \
+  'https://tw2-social-api-dev.t-wal.com/admin/v1.0/members/b8ce42c7-7feb-4ab2-a525-5fc13e2816af/reports/policy-limits:release' \
+  -H 'accept: */*' \
+  -d ''
 
 "01HZKDY99NZBRTG8XDM2DN4N0N"
 
