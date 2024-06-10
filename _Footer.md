@@ -1,30 +1,42 @@
 ```
+------------------- ⭐️ Request ⭐️ -------------------
+    ✔︎ [GET] http://test.travel-wallet.com/api/payment/v1.0/groups/893
+    ✔︎ API: /api/payment/v1.0/groups/893
+	✔︎ Request Header: 
+		tw-client-os-version: 17.0.2
+		tw-client-device: iPhone 15
+		Authorization: Bearer EjWLsBpwdMe3XxQVvBfzmR41
+		tw-client-os: ios
+		tw-client-uuid: 273AC3A1-B5F7-4790-827D-698B1F9C344B
+		tw-client-app-version: 2.27.0
+
 ------------------- ✅ Response Success ✅ -------------------
-    ✔︎ [200] http://test.travel-wallet.com/api/payment/v1.0/groups/844
-    ✔︎ API: /api/payment/v1.0/groups/844
+    ✔︎ [200] http://test.travel-wallet.com/api/payment/v1.0/groups/893
+    ✔︎ API: /api/payment/v1.0/groups/893
 	✔︎ Response Header: 
-		Content-Type: application/json; charset=utf-8
-		Status: 304 Not Modified
-		X-Permitted-Cross-Domain-Policies: none
-		X-Request-Id: eed0ad17-bd35-4fba-aff1-2cdd38f25b8d
-		X-Download-Options: noopen
-		Referrer-Policy: strict-origin-when-cross-origin
-		Content-Encoding: gzip
-		X-Runtime: 0.065704
-		Etag: W/"3a5174db398464d35f174b2bc3b41e5b"
-		X-Content-Type-Options: nosniff
-		Connection: keep-alive
-		X-XSS-Protection: 1; mode=block
-		Cache-Control: max-age=0, private, must-revalidate
 		Vary: Accept, Origin
-		Date: Mon, 10 Jun 2024 06:33:34 GMT
-		X-Frame-Options: SAMEORIGIN
+		Content-Type: application/json; charset=utf-8
+		X-Request-Id: 1fc5d8ca-520c-4259-82d6-60dea04e69a5
 		Transfer-Encoding: Identity
+		X-Content-Type-Options: nosniff
+		Status: 304 Not Modified
+		X-XSS-Protection: 1; mode=block
+		Content-Encoding: gzip
+		X-Frame-Options: SAMEORIGIN
+		Date: Mon, 10 Jun 2024 23:36:33 GMT
+		Etag: W/"3a5174db398464d35f174b2bc3b41e5b"
+		Connection: keep-alive
+		X-Runtime: 0.061566
+		Referrer-Policy: strict-origin-when-cross-origin
+		X-Download-Options: noopen
+		Cache-Control: max-age=0, private, must-revalidate
+		X-Permitted-Cross-Domain-Policies: none
 	✔︎ Response Data:
 		{
   "code" : 20022,
   "message" : "참여 가능한 결제 그룹이 없어요! 확인 후 다시 시도해 주세요."
 }
+
 
 박요섭
 curl -X 'POST' \
