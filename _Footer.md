@@ -1,8 +1,53 @@
 ```
+박요섭
 curl -X 'POST' \
   'https://tw2-social-api-dev.t-wal.com/admin/v1.0/members/b8ce42c7-7feb-4ab2-a525-5fc13e2816af/reports/policy-limits:release' \
   -H 'accept: */*' \
   -d ''
+
+최진용
+curl -X 'POST' \
+  'https://tw2-social-api-dev.t-wal.com/admin/v1.0/members/a1cb432d-6749-4094-abe6-92f05a66e21f/reports/policy-limits:release' \
+  -H 'accept: */*' \
+  -d ''
+
+이정엽
+curl -X 'POST' \
+  'https://tw2-social-api-dev.t-wal.com/admin/v1.0/members/1dab2b97-57ed-48e2-b219-807ebab87682/reports/policy-limits:release' \
+  -H 'accept: */*' \
+  -d ''
+
+박상권
+curl -X 'POST' \
+  'https://tw2-social-api-dev.t-wal.com/admin/v1.0/members/f19c358f-6bba-4bc9-9e01-d00e143d1569/reports/policy-limits:release' \
+  -H 'accept: */*' \
+  -d ''
+
+김주환
+curl -X 'POST' \
+  'https://tw2-social-api-dev.t-wal.com/admin/v1.0/members/586b7734-22da-47e8-b7b2-94a50adca02d/reports/policy-limits:release' \
+  -H 'accept: */*' \
+  -d ''
+
+홍예지
+curl -X 'POST' \
+  'https://tw2-social-api-dev.t-wal.com/admin/v1.0/members/741d7455-296b-45e7-9028-f53be6c5d3c4/reports/policy-limits:release' \
+  -H 'accept: */*' \
+  -d ''
+
+이병탁
+curl -X 'POST' \
+  'https://tw2-social-api-dev.t-wal.com/admin/v1.0/members/0db98581-c9ed-48e8-9cbe-d412adac696b/reports/policy-limits:release' \
+  -H 'accept: */*' \
+  -d ''
+
+박홍철
+curl -X 'POST' \
+  'https://tw2-social-api-dev.t-wal.com/admin/v1.0/members/1d3f7a54-ec92-439f-9015-49302ed43425/reports/policy-limits:release' \
+  -H 'accept: */*' \
+  -d ''
+
+
 
 "01HZKDY99NZBRTG8XDM2DN4N0N"
 
