@@ -1,8 +1,5 @@
 ```
 mqgs-wgdu-cgrk-jnzw
-
-
-
 #!/bin/sh
 
 echo ""
@@ -15,7 +12,7 @@ echo ""
 echo "-------------- 1. Archive --------------"
 echo ""
 xcodebuild -workspace TravelWallet.xcworkspace \
-    -scheme TravelWallet clean archive -configuration release \
+    -scheme TravelWalletBeta clean archive -configuration release \
     -sdk iphoneos \
     -archivePath "TravelWallet.xcarchive"
 echo ""
@@ -31,23 +28,43 @@ xcodebuild -exportArchive -archivePath "TravelWallet.xcarchive" \
     -exportOptionsPlist "TravelWallet/exportOptions.plist" \
     -exportPath "TravelWalletIPA"
 echo ""
-echo " [Success] ipa file path: ./ TravelWalletIPA/TravelWallet.ipa"
+echo " [Success] ipa file path: ./TravelWalletIPA/TravelWallet.ipa"
 echo ""
 echo ""
 echo ""
 echo ""
-echo "-------------- 3. NHN AppGuard 적용 --------------"
+echo "-------------- 3. 아카이브 파일 삭제 --------------"
+echo ""
+echo ""
+rm -r ./TravelWallet.xcarchive
+echo ""
+echo ""
+echo "-------------- 4. NHN AppGuard 적용 --------------"
 echo ""
 echo ""
 ./AppGuard-CLI/AppGuard_iOS_CLI -n "TravelWalletIPA/TravelWallet.ipa" -o "ResignedTravelWallet.ipa" -v "0ZdiOVJ9S4CHIzB4" --latestVersion --enterprise --class_obf
 echo ""
 echo ""
+echo "-------------- 5. IPA파일 파일 삭제 --------------"
 echo ""
 echo ""
-echo "-------------- 4. testflight 업로드 --------------"
+rm -r ./TravelWalletIPA
+echo ""
+echo ""
+echo ""
+echo "-------------- 6. testflight 업로드 --------------"
 echo ""
 echo ""
 xcrun altool --upload-app -f "out/ResignedTravelWallet.ipa" -type ios -u "yoseop.park@travel-wallet.com" -p "pyul-xegk-jwww-xtyn" --verbose
+echo ""
+echo ""
+echo "-------------- 7. resigned IPA파일 파일 삭제 --------------"
+echo ""
+echo ""
+rm -r ./out
+echo ""
+echo ""
+echo ""
 echo ""
 echo ""
 echo "============== End ==============="
@@ -55,6 +72,7 @@ echo ""
 echo ""
 echo ""
 echo ""
+
 
 
 박요섭
