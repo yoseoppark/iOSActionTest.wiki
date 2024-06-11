@@ -1,41 +1,56 @@
 ```
-------------------- ⭐️ Request ⭐️ -------------------
-    ✔︎ [GET] http://test.travel-wallet.com/api/payment/v1.0/groups/893
-    ✔︎ API: /api/payment/v1.0/groups/893
-	✔︎ Request Header: 
-		tw-client-os-version: 17.0.2
-		tw-client-device: iPhone 15
-		Authorization: Bearer EjWLsBpwdMe3XxQVvBfzmR41
-		tw-client-os: ios
-		tw-client-uuid: 273AC3A1-B5F7-4790-827D-698B1F9C344B
-		tw-client-app-version: 2.27.0
+#!/bin/sh
 
-------------------- ✅ Response Success ✅ -------------------
-    ✔︎ [200] http://test.travel-wallet.com/api/payment/v1.0/groups/893
-    ✔︎ API: /api/payment/v1.0/groups/893
-	✔︎ Response Header: 
-		Vary: Accept, Origin
-		Content-Type: application/json; charset=utf-8
-		X-Request-Id: 1fc5d8ca-520c-4259-82d6-60dea04e69a5
-		Transfer-Encoding: Identity
-		X-Content-Type-Options: nosniff
-		Status: 304 Not Modified
-		X-XSS-Protection: 1; mode=block
-		Content-Encoding: gzip
-		X-Frame-Options: SAMEORIGIN
-		Date: Mon, 10 Jun 2024 23:36:33 GMT
-		Etag: W/"3a5174db398464d35f174b2bc3b41e5b"
-		Connection: keep-alive
-		X-Runtime: 0.061566
-		Referrer-Policy: strict-origin-when-cross-origin
-		X-Download-Options: noopen
-		Cache-Control: max-age=0, private, must-revalidate
-		X-Permitted-Cross-Domain-Policies: none
-	✔︎ Response Data:
-		{
-  "code" : 20022,
-  "message" : "참여 가능한 결제 그룹이 없어요! 확인 후 다시 시도해 주세요."
-}
+echo ""
+echo ""
+echo "============== Start ==============="
+echo ""
+echo ""
+echo ""
+echo ""
+echo "-------------- 1. Archive --------------"
+echo ""
+xcodebuild -workspace TravelWallet.xcworkspace \
+    -scheme TravelWallet clean archive -configuration release \
+    -sdk iphoneos \
+    -archivePath "TravelWallet.xcarchive"
+echo ""
+echo " [Success] archive file path: ./TravelWallet.xcarchive"
+echo ""
+echo ""
+echo ""
+echo ""
+echo "-------------- 2. Create IPA --------------"
+echo ""
+echo ""
+xcodebuild -exportArchive -archivePath "TravelWallet.xcarchive" \
+    -exportOptionsPlist "TravelWallet/exportOptions.plist" \
+    -exportPath "TravelWalletIPA"
+echo ""
+echo " [Success] ipa file path: ./ TravelWalletIPA/TravelWallet.ipa"
+echo ""
+echo ""
+echo ""
+echo ""
+echo "-------------- 3. NHN AppGuard 적용 --------------"
+echo ""
+echo ""
+./AppGuard-CLI/AppGuard_iOS_CLI -n "TravelWalletIPA/TravelWallet.ipa" -o "ResignedTravelWallet.ipa" -v "0ZdiOVJ9S4CHIzB4" --latestVersion --enterprise --class_obf
+echo ""
+echo ""
+echo ""
+echo ""
+echo "-------------- 4. testflight 업로드 --------------"
+echo ""
+echo ""
+xcrun altool --upload-app -f "out/ResignedTravelWallet.ipa" -type ios -u "yoseop.park@travel-wallet.com" -p "pyul-xegk-jwww-xtyn" --verbose
+echo ""
+echo ""
+echo "============== End ==============="
+echo ""
+echo ""
+echo ""
+echo ""
 
 
 박요섭
