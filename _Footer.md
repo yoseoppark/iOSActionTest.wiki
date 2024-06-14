@@ -1,4 +1,11 @@
 ```
+
+case userUUIDDifferent = 1006
+    case userNotExisting = 1005
+    case passwordWrong5Times = 1001
+    case userRemoved = 1009           //탈퇴된 계정
+    case userBanned = 1011            //사용이 거부된 계정
+
 [
     {
       "group_name" : "트래블페이",
