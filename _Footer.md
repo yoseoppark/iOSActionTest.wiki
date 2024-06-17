@@ -1,4 +1,7 @@
 ```
+/usr/libexec/Plistbuddy -c "Set CFBundleVersion $SBUILD_NUMBER" "$PLIST"
+/usr/libexec/Plistbuddy -c "Set CFBundleShortVersionString $BUNDLE_SHORT_VERSION" "$PLIST"
+
 #!/bin/bash
 # This script is designed to increment the build number consistently across all
 # targets.
