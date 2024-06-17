@@ -1,96 +1,36 @@
 ```
+#!/bin/bash
+# This script is designed to increment the build number consistently across all
+# targets.
 
-case userUUIDDifferent = 1006
-    case userNotExisting = 1005
-    case passwordWrong5Times = 1001
-    case userRemoved = 1009           //탈퇴된 계정
-    case userBanned = 1011            //사용이 거부된 계정
+# Navigating to the 'carbonwatchuk' directory inside the source root.
+cd "$SRCROOT/$PRODUCT_NAME"
 
-[
-    {
-      "group_name" : "트래블페이",
-      "records" : [
-        {
-          "description" : "현재 충전되어 있는 모든 통화금액의 합산입니다.\n충전금을 사용하여 여분이 생기면 다시 충전 할 수 있습니다.",
-          "sub_records" : [
-            {
-              "current_amount" : 1634357,
-              "display_current_amount" : "충전금액 1,634,357 원",
-              "display_limit_amount" : "2,000,000원",
-              "display_remain_amount" : "충전한도 365,643원",
-              "limit_amount" : 2000000,
-              "remain_amount" : 365643,
-              "sub_title" : "내 카드 한도"
-            }
-          ],
-          "title" : "카드충전한도"
-        },
-        {
-          "description" : "ATM출금은 1회 400불까지 인출 가능합니다.",
-          "sub_records" : [
-            {
-              "current_amount" : 0,
-              "display_current_amount" : "이용금액 $ 0",
-              "display_limit_amount" : "$ 1,000",
-              "display_remain_amount" : "이용가능금액 $ 1,000",
-              "limit_amount" : 1000,
-              "remain_amount" : 1000,
-              "sub_title" : "1일 한도"
-            },
-            {
-              "current_amount" : 0,
-              "display_current_amount" : "이용금액 $ 0",
-              "display_limit_amount" : "$ 2,000",
-              "display_remain_amount" : "이용가능금액 $ 2,000",
-              "limit_amount" : 2000,
-              "remain_amount" : 2000,
-              "sub_title" : "월간 한도"
-            }
-          ],
-          "title" : "ATM출금한도"
-        },
-        {
-          "description" : "계좌송금은 1일 1회 가능합니다.",
-          "sub_records" : [
-            {
-              "current_amount" : 0,
-              "display_current_amount" : "이용금액 $ 0",
-              "display_limit_amount" : "$ 10,000",
-              "display_remain_amount" : "이용가능금액 $ 10,000",
-              "limit_amount" : 10000,
-              "remain_amount" : 10000,
-              "sub_title" : "월간 한도"
-            },
-            {
-              "current_amount" : 0,
-              "display_current_amount" : "이용금액 $ 0",
-              "display_limit_amount" : "$ 50,000",
-              "display_remain_amount" : "이용가능금액 $ 50,000",
-              "limit_amount" : 50000,
-              "remain_amount" : 50000,
-              "sub_title" : "연간 한도"
-            }
-          ],
-          "title" : "계좌송금한도"
-        },
-        {
-          "description" : "연간 카드 결제 한도 10만 달러를 초과해 결제할 수 없습니다.\n카드 결제 금액은 연간으로 집계되며, 매년 1월 1일 한국시간 기준으로 초기화됩니다.",
-          "sub_records" : [
-            {
-              "current_amount" : 0,
-              "display_current_amount" : "이용금액 $ 0",
-              "display_limit_amount" : "$ 100,000",
-              "display_remain_amount" : "이용가능금액 $ 100,000",
-              "limit_amount" : 100000,
-              "remain_amount" : 100000,
-              "sub_title" : "연간 한도"
-            }
-          ],
-          "title" : "카드결제한도"
-        }
-      ]
-    }
-  ]
+# Get the current date in the format "YYYYMMDD".
+current_date=$(date "+%Y%m%d")
+
+# Parse the 'Config.xcconfig' file to retrieve the previous build number. 
+# The 'awk' command is used to find the line containing "BUILD_NUMBER"
+# and the 'tr' command is used to remove any spaces.
+previous_build_number=$(awk -F "=" '/BUILD_NUMBER/ {print $2}' Config.xcconfig | tr -d ' ')
+
+# Extract the date part and the counter part from the previous build number.
+previous_date="${previous_build_number:0:8}"
+counter="${previous_build_number:8}"
+
+# If the current date matches the date from the previous build number, 
+# increment the counter. Otherwise, reset the counter to 1.
+new_counter=$((current_date == previous_date ? counter + 1 : 1))
+
+# Combine the current date and the new counter to create the new build number.
+new_build_number="${current_date}${new_counter}"
+
+# Use 'sed' command to replace the previous build number with the new build 
+# number in the 'Config.xcconfig' file.
+sed -i -e "/BUILD_NUMBER =/ s/= .*/= $new_build_number/" Config.xcconfig
+
+# Remove the backup file created by 'sed' command.
+rm -f Config.xcconfig-e
 
 mqgs-wgdu-cgrk-jnzw
 #!/bin/sh
