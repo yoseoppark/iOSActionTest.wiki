@@ -380,6 +380,14 @@ class Stopwatch {
     }
 }
 
-•
+개인(신용)정보 제3자 제공 동의
+https://www.travel-wallet.com/docs/personal_info_age
+금융거래정보 제3자 제공 동의
+https://www.travel-wallet.com/docs/financial_information_agr
+자동충전 신청 및 출금 동의서
+https://www.travel-wallet.com/docs/automatic_charging_agr
+자동충전 유의사항
+https://www.travel-wallet.com/docs/automatic_guide
+
 
 ```
