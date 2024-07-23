@@ -1,5 +1,48 @@
 ```
-[∣](https://web-contents.travel-wallet.com/krw-promotion)
+------------------- ⭐️ Request ⭐️ -------------------
+    ✔︎ [DELETE] http://test-dev.travel-wallet.com/api/v4/users/296/card/6399898
+    ✔︎ API: /api/v4/users/296/card/6399898
+	✔︎ Request Header: 
+		tw-client-os-version: 16.1.2
+		Content-Type: application/json
+		tw-client-uuid: A4E06A17-3952-4D55-9EC5-0631FC5D6ECD
+		Authorization: Bearer YuDArNBf91fadmVTGRQRkojd
+		tw-client-app-version: 2.30.0
+		tw-client-device: iPhone 13
+		tw-client-os: ios
+	✔︎ Request Data:
+		{
+  "uuid" : "A4E06A17-3952-4D55-9EC5-0631FC5D6ECD"
+}
+
+------------------- ✅ Response Success ✅ -------------------
+    ✔︎ [200] http://test-dev.travel-wallet.com/api/v4/users/296/card/6399898
+    ✔︎ API: /api/v4/users/296/card/6399898
+	✔︎ Response Header: 
+		X-MiniProfiler-Original-Cache-Control: max-age=0, private, must-revalidate
+		Vary: Origin
+		Cache-Control: no-store, must-revalidate, private, max-age=0
+		Transfer-Encoding: Identity
+		Referrer-Policy: strict-origin-when-cross-origin
+		Connection: keep-alive
+		X-Frame-Options: SAMEORIGIN
+		X-Permitted-Cross-Domain-Policies: none
+		X-XSS-Protection: 1; mode=block
+		Status: 200 OK
+		X-MiniProfiler-Ids: tk6hhy8jjibf3r2og7o5,4nbz3hn8at8zzgxnrczd,3vsfezli20gvoi94jbwv,lw9jc4g8pfcaxabco024,kh23g8hjzx95hrgge003,zjti6pf61er1qggfllb1,yjlrf5koz8jarkp1ddtx,nr3onkjqv1lr87yixhb4,pzc6ntb193qj6iy14br3,yqkfhg5mcjwn5cs0y2xx,jsmu3rslbvj9ktnuhih9,10rbeyt64mblq7qld7lb,vf0t8a1hldcc1m2tarjv,i600z1way0z94v0sh998,tprzgxzwzp4trrfejprr,flzj7w937jrfmcgwxi05,tex265ztdt8g2b4a5qzj,wd71gw13bjsia9a4udj1,tsif0ndebwytce3pqrsu,resfhpustdtyqa3hx6ar
+		Date: Tue, 23 Jul 2024 08:18:12 GMT
+		Content-Type: application/json; charset=utf-8
+		Content-Encoding: gzip
+		X-Runtime: 0.341705
+		Set-Cookie: __profilin=p%3Dt; path=/; HttpOnly; SameSite=Lax
+		X-Download-Options: noopen
+		X-Request-Id: 877c08ea-cb6f-420c-9e6e-18f376be489e
+		X-Content-Type-Options: nosniff
+	✔︎ Response Data:
+		{
+  "code" : 9999,
+  "message" : "일시적인 문제가 발생했습니다.\n다시 시도하시거나 고객센터로 문의해주세요."
+}
 
 #하드코딩
 - 카드관리 > 카드 발급 받기 > 카드 발급 화면
