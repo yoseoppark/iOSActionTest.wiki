@@ -1,20 +1,25 @@
 ```
-------------------- ⭐️ Request ⭐️ -------------------
-    ✔︎ [DELETE] http://test-dev.travel-wallet.com/api/v4/users/296/card/6399898
-    ✔︎ API: /api/v4/users/296/card/6399898
-	✔︎ Request Header: 
-		tw-client-os-version: 16.1.2
-		Content-Type: application/json
-		tw-client-uuid: A4E06A17-3952-4D55-9EC5-0631FC5D6ECD
-		Authorization: Bearer YuDArNBf91fadmVTGRQRkojd
-		tw-client-app-version: 2.30.0
-		tw-client-device: iPhone 13
-		tw-client-os: ios
-	✔︎ Request Data:
-		{
-  "uuid" : "A4E06A17-3952-4D55-9EC5-0631FC5D6ECD"
+ public extension UIImage {
+
+  /**
+   Returns image with size 1x1px of certain color.
+   */
+ class func imageWithColor(color : UIColor) -> UIImage? {
+    let rect = CGRect(x: 0, y: 0, width: 1, height: 1)
+    UIGraphicsBeginImageContext(rect.size)
+    let context = UIGraphicsGetCurrentContext()
+
+    context?.setFillColor(color.cgColor)
+
+    context?.fill(rect)
+
+    let image = UIGraphicsGetImageFromCurrentImageContext()
+    UIGraphicsEndImageContext()
+
+    return image
 }
 
+ }
 ------------------- ✅ Response Success ✅ -------------------
     ✔︎ [200] http://test-dev.travel-wallet.com/api/v4/users/296/card/6399898
     ✔︎ API: /api/v4/users/296/card/6399898
