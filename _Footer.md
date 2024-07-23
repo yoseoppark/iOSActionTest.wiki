@@ -1,5 +1,5 @@
 ```
-∣
+[∣](https://web-contents.travel-wallet.com/krw-promotion)
 
 #하드코딩
 - 카드관리 > 카드 발급 받기 > 카드 발급 화면
