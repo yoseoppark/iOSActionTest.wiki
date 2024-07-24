@@ -1,4 +1,51 @@
 ```
+------------------- ⭐️ Request ⭐️ -------------------
+    ✔︎ [GET] http://dev-rails2.travel-wallet.com/api/v4/users/296/ars-auth/201211553568H2Q?uuid=A4E06A17-3952-4D55-9EC5-0631FC5D6ECD
+    ✔︎ API: /api/v4/users/296/ars-auth/201211553568H2Q
+	✔︎ Request Header: 
+		tw-client-app-version: 2.30.0
+		tw-client-device: iPhone 13
+		Content-Type: application/json
+		tw-client-os: ios
+		Authorization: Bearer MVPrggytAZcS6y3q4kvfGVRn
+		tw-client-uuid: A4E06A17-3952-4D55-9EC5-0631FC5D6ECD
+		tw-client-os-version: 16.1.2
+
+------------------- ✅ Response Success ✅ -------------------
+    ✔︎ [200] http://dev-rails2.travel-wallet.com/api/v4/users/296/ars-auth/201211553568H2Q?uuid=A4E06A17-3952-4D55-9EC5-0631FC5D6ECD
+    ✔︎ API: /api/v4/users/296/ars-auth/201211553568H2Q
+	✔︎ Response Header: 
+		Content-Encoding: gzip
+		X-XSS-Protection: 1; mode=block
+		Content-Type: application/json; charset=utf-8
+		X-MiniProfiler-Ids: 9bv579b880qskqw8so7f,bowri99lcjtvk16wtwzm,5d15ldjwqtbyx8svozq6,3xjixjuhpngxtjo701a6,j0835470fyeqs7ibj7gz,p19echvnbmgguus39ldo,y8o9m81svya8tfz9nqnb,q4n1kb1s2b8wgmwjyl8b,do6i4t2uhi1g001985ve,2lhn1islko3udnuwdh0h,f4sirgw4vxb9vou70iw3,ec2o775s41gvgvmkrdsg,uaa7a6krreqvlvw0o5p,34vanc0huzbbhynr4xbd,k37jnhb104l71a7sq03u,22om1jasa4hh06yb2n6p,8298tlt3t27nw3f8zhq2,jkannzs6i7281ww44z72,7auv9n1p2af9q79inglp,2xeedez5f3m2h7fczxez
+		Connection: keep-alive
+		X-Request-Id: aaf4765f-0487-4462-82c7-59148ce90362
+		Cache-Control: no-store, must-revalidate, private, max-age=0
+		Date: Wed, 24 Jul 2024 06:54:01 GMT
+		X-MiniProfiler-Original-Cache-Control: max-age=0, private, must-revalidate
+		X-Runtime: 0.176364
+		Referrer-Policy: strict-origin-when-cross-origin
+		X-Permitted-Cross-Domain-Policies: none
+		X-Frame-Options: SAMEORIGIN
+		X-Content-Type-Options: nosniff
+		Status: 200 OK
+		X-Download-Options: noopen
+		Vary: Origin
+		Transfer-Encoding: Identity
+		Set-Cookie: __profilin=p%3Dt; path=/; HttpOnly; SameSite=Lax
+	✔︎ Response Data:
+		{
+  "code" : 2000,
+  "data" : {
+    "fintech_use_num" : "",
+    "is_penny_test_needed" : false,
+    "status" : 1
+  },
+  "message" : "정상"
+}
+
+
  public extension UIImage {
 
   /**
