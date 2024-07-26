@@ -1,50 +1,479 @@
 ```
-------------------- ⭐️ Request ⭐️ -------------------
-    ✔︎ [GET] http://dev-rails2.travel-wallet.com/api/v4/users/296/ars-auth/201211553568H2Q?uuid=A4E06A17-3952-4D55-9EC5-0631FC5D6ECD
-    ✔︎ API: /api/v4/users/296/ars-auth/201211553568H2Q
-	✔︎ Request Header: 
-		tw-client-app-version: 2.30.0
-		tw-client-device: iPhone 13
-		Content-Type: application/json
-		tw-client-os: ios
-		Authorization: Bearer MVPrggytAZcS6y3q4kvfGVRn
-		tw-client-uuid: A4E06A17-3952-4D55-9EC5-0631FC5D6ECD
-		tw-client-os-version: 16.1.2
 
-------------------- ✅ Response Success ✅ -------------------
-    ✔︎ [200] http://dev-rails2.travel-wallet.com/api/v4/users/296/ars-auth/201211553568H2Q?uuid=A4E06A17-3952-4D55-9EC5-0631FC5D6ECD
-    ✔︎ API: /api/v4/users/296/ars-auth/201211553568H2Q
-	✔︎ Response Header: 
-		Content-Encoding: gzip
-		X-XSS-Protection: 1; mode=block
-		Content-Type: application/json; charset=utf-8
-		X-MiniProfiler-Ids: 9bv579b880qskqw8so7f,bowri99lcjtvk16wtwzm,5d15ldjwqtbyx8svozq6,3xjixjuhpngxtjo701a6,j0835470fyeqs7ibj7gz,p19echvnbmgguus39ldo,y8o9m81svya8tfz9nqnb,q4n1kb1s2b8wgmwjyl8b,do6i4t2uhi1g001985ve,2lhn1islko3udnuwdh0h,f4sirgw4vxb9vou70iw3,ec2o775s41gvgvmkrdsg,uaa7a6krreqvlvw0o5p,34vanc0huzbbhynr4xbd,k37jnhb104l71a7sq03u,22om1jasa4hh06yb2n6p,8298tlt3t27nw3f8zhq2,jkannzs6i7281ww44z72,7auv9n1p2af9q79inglp,2xeedez5f3m2h7fczxez
-		Connection: keep-alive
-		X-Request-Id: aaf4765f-0487-4462-82c7-59148ce90362
-		Cache-Control: no-store, must-revalidate, private, max-age=0
-		Date: Wed, 24 Jul 2024 06:54:01 GMT
-		X-MiniProfiler-Original-Cache-Control: max-age=0, private, must-revalidate
-		X-Runtime: 0.176364
-		Referrer-Policy: strict-origin-when-cross-origin
-		X-Permitted-Cross-Domain-Policies: none
-		X-Frame-Options: SAMEORIGIN
-		X-Content-Type-Options: nosniff
-		Status: 200 OK
-		X-Download-Options: noopen
-		Vary: Origin
-		Transfer-Encoding: Identity
-		Set-Cookie: __profilin=p%3Dt; path=/; HttpOnly; SameSite=Lax
-	✔︎ Response Data:
-		{
-  "code" : 2000,
-  "data" : {
-    "fintech_use_num" : "",
-    "is_penny_test_needed" : false,
-    "status" : 1
-  },
-  "message" : "정상"
-}
 
+-------------------------------------------------------------------------------- 버튼 2개
+
+title: "사용불가능한 계좌입니다.";
+message: "계좌관리 화면으로 이동하시겠습니까?"
+left: "아니오"
+right: "네" 
+
+title: "안내";
+message: "계좌를 삭제하시겠습니까?"
+left: "아니오"
+right: "네" 
+
+title: "안내";
+message: "변경을 취소하시겠습니까?"
+left: "아니오"
+right: "네" 
+
+title: "취소하시겠습니까?",
+message: "지금까지 입력하신 모든 정보가\n초기화됩니다.",
+left: "아니오"
+right: "신청취소"
+
+title: "안내"
+message:"진행중인 결제를\n멈추시겠습니까?"
+left: "아니오",
+right: "네"
+
+title: "안내"
+message: "멤버들이 결제 금액을 확인 중입니다.\n확인 요청을 취소하시겠습니까?"
+left: "아니오",
+right: "네"
+
+title: "메모 저장", 
+message: "변경사항을 저장하시겠습니까?", 
+left: "아니오", 
+right: "네"
+
+-------------------------------------------------------------------------------- 버튼 2개 
+
+title: "신분증 진위 확인 실패",
+message: "\(서버에러 메시지)\n\n수기확인을 요청하시면 다소 시간이 지연 될 수 있습니다.",
+left: "재시도"
+right: "수기확인"
+
+title: "월렛 만들기 안내",
+message: "해당 기능을 사용하려면 먼저 월렛을 만들어야 합니다. 월렛을 만드시겠습니까?",
+left: "취소"
+right: "확인"
+
+title: "안내",
+message: "재발급 시, 보유하신 카드는\n더 이상 사용할 수 없습니다.",
+left: "취소"
+right: "확인"
+
+title: "트래블월렛 앱 업데이트 안내", 
+message: "안정적인 서비스 사용을 위해\n최신 버전으로 업데이트 해주세요.", 
+left: "다음에 할래요", 
+right: "업데이트"
+
+title: "직접촬영 안내",
+message: "신분증을 직접 촬영하시는 경우 수기확인이 필요합니다. 1영업일 이상 소요될 수 있습니다.",
+left: "취소"
+right: "다음"
+
+title: "안내",
+message: "결제 QR을 촬영하려면 설정에서 카메라\n권한 접근 권한을 허용해 주세요."
+left: "취소",
+right: "설정",
+
+title: "안내"
+message: "결제를 취소할까요? 결제를 취소하면 가맹점에서 다시 시작해야 합니다.",
+left: "취소",
+right: "결제 취소",
+
+title: "안내",
+message: "카드가 비활성화되어 결제를 진행할 수 없습니다. 카드를 활성화하고 결제를 진행하시겠습니까?",
+left: "취소",
+right: "결제 진행",
+
+title: "안내", 
+message: "원화금액 기준 1원 미만의 금액은 지갑에서만 차감되고 실제로 입금 처리되지 않습니다. 그래도 환불하시겠습니까?" 
+left: "취소",
+right: "확인"
+
+title: "최근 내역 삭제",
+message: "\"\(name) \(phoneNumber)\"\n삭제할까요?",
+left: "취소",
+right: "삭제"
+
+title: "안내"
+message: "그룹의 결제 상태를 변경하시겠습니까?",
+left: "취소",
+right: "확인",
+
+title: "안내"
+message: "대표자가 N빵 그룹을 나가면, 결제 그룹이 삭제됩니다. N빵 그룹을 삭제하시겠습니까?"
+left: "취소",
+right: "그룹 삭제"
+
+title: "안내"
+message: "N빵 결제 그룹을 나가겠습니까?"
+left: "취소",
+right: "그룹 나가기"
+
+title: "안내",
+message: "\(member.nickname)님을 그룹에서 삭제하시겠습니까?",
+left: "취소",
+right: "삭제"
+
+title: "결제 금액 확인",
+message: "\(groupNickname)의 대표가 결제 금액 확인을 요청했습니다.\n결제 금액: \(displayAmount)",
+left: "결제 거부",
+right: "결제 승인",
+
+title: "안내",
+message: "모임에서 나가시겠습니까?",
+left: "취소",
+right: "확인",
+
+title: "안내",
+message: "해당 멤버를 모임에서 내보내시겠어요?",
+left: "취소",
+right: "확인",
+
+title: "안내",
+message: "댓글을 삭제하시겠습니까?",
+left: "취소",
+right: "확인",
+
+title: "안내",
+message: "\(commentAuthorNickname)님을 차단하시겠어요?\n차단할 경우 해당 회원이 작성한 글, 댓글을 모두 볼 수 없고, 함께 가입된 모든 모임에서 나가집니다.",
+left: "취소",
+right: "확인",
+
+title: "안내",
+message: "댓글을 삭제하시겠습니까?",
+left: "취소",
+right: "확인",
+
+title: "안내",
+message: "\(replyAuthorNickname)님을 차단하시겠어요?\n차단할 경우 해당 회원이 작성한 글, 댓글을 모두 볼 수 없고, 함께 가입된 모든 모임에서 나가집니다.",
+left: "취소",
+right: "확인",
+
+title: "안내",
+message: "댓글 수정을 취소하시겠습니까?",
+left: "취소",
+right: "확인",
+
+title: "안내",
+message: "게시글을 삭제하여도 결제 그룹은 남아있습니다. 게시글을 삭제하시겠습니까?",
+left: "취소",
+right: "삭제",
+
+title: "안내",
+message: "\(nickname)님을 차단하시겠어요?\n차단할 경우 해당 회원이 작성한 글, 댓글을 모두 볼 수 없고, 함께 가입된 모든 모임에서 나가집니다.",
+left: "취소",
+right: "확인",
+
+title: "안내",
+message: "댓글을 삭제하시겠습니까?",
+left: "취소",
+right: "확인",
+
+title: "안내",
+message: "\(commentAuthorNickname)님을 차단하시겠어요?\n차단할 경우 해당 회원이 작성한 글, 댓글을 모두 볼 수 없고, 함께 가입된 모든 모임에서 나가집니다.",
+left: "취소",
+right: "확인",
+
+title: "안내",
+message: "참여할 수 있는 N빵 결제 그룹 개수를 초과하였습니다. 결제 그룹 리스트를 확인해 주세요.",
+left: "취소",
+right: "그룹 확인",
+
+title: "안내",
+message: "생성할 수 있는 N빵 결제 그룹 개수를 초과하였습니다. 결제 그룹 리스트를 확인해 주세요.",
+left: "취소",
+right: "그룹 확인",
+
+title: "안내",
+message: "모임에 참여하려면\n월렛을 먼저 생성해 주세요.",
+left: "취소",
+right: "월렛 만들기",
+
+title: "안내",
+message: "작성한 내용이 사라집니다.\n정말 나가시겠습니까?",
+left: "취소",
+right: "나가기",
+
+title: "안내",
+message: "일부 이미지가 업로드되지 않았습니다.\n그래도 게시하겠습니까?",
+left: "취소",
+right: "확인",
+
+title: "게시물 등록 실패",
+message: "게시물 등록에 실패했습니다.",
+left: "확인",
+right: "다시시도",
+
+title: "안내",
+message: "게시글을 삭제하여도 결제 그룹은 남아있습니다. 게시글을 삭제하시겠습니까?",
+left: "취소",
+right: "삭제",
+
+title: "안내",
+message: "\(authorNickname)님을 차단하시겠어요?\n차단할 경우 해당 회원이 작성한 글, 댓글을 모두 볼 수 없고, 함께 가입된 모든 모임에서 나가집니다.",
+left: "취소",
+right: "확인",
+
+title: "안내",
+message: "소셜페이를 계속 이용하시려면\n월렛을 먼저 생성해 주세요.",
+left: "취소",
+right: "월렛 만들기",
+
+title: "수취인 삭제"
+message: "정말 수취인 정보를\n삭제하시겠습니까?"
+left: "취소",
+right: "삭제",
+
+title: "지급정보 삭제"
+message: "정말 지급정보를\n삭제하시겠습니까?"
+left: "취소",
+right: "삭제",
+
+title: "재인증 하시겠습니까?",
+message: "신분증 인증이 되어있습니다.\n다시 인증 요청하시겠습니까?",
+left: "취소",
+right: "재인증",
+
+title: "Face ID 권한 설정",
+message: "기기에 Face ID가 설정되어야 사용할 수 있습니다.",
+left: "확인", 
+right: "설정으로",
+
+title: "Touch ID 권한 설정",
+message: "기기에 Touch ID가 설정되어야 사용할 수 있습니다.",
+left: "확인", 
+right: "설정으로",
+
+title: "프로필을 변경하시겠습니까?"
+message: "닉네임은 \(limitDay)일마다 한 번\n수정할 수 있어요.",
+left: "취소",
+right: "확인",
+
+title: "사진 접근 권한 허용",
+message: "모든 사진에 대한 접근을 허용하지 않은 경우 일부 기능 사용에 제한이 있을 수 있습니다",
+left: "거부",
+right: "허용",
+
+title: "작성한 리뷰를 삭제하시겠습니까?", 
+message: "삭제한 평가는 다시 복원할 수 없습니다.", 
+left: "취소", 
+right: "확인"
+
+title: "안내",
+message: "내가 남긴 리뷰는 프로필에서 모아볼 수 있어요.",
+left: "닫기",
+right: "바로가기",
+
+title: "안내", 
+message: "작성중인 리뷰가 사라집니다.\n그래도 나가시겠습니까?", 
+left: "취소", 
+right: "확인"
+
+title: "작성한 리뷰를 삭제하시겠습니까?", 
+message: "삭제한 평가는 다시 복원할 수 없습니다.", 
+left: "취소", 
+right: "확인"
+
+title: "안내", 
+message: "작성중인 리뷰가 사라집니다.\n그래도 나가시겠습니까?", 
+left: "취소", 
+right: "확인"
+
+title: "안내", 
+message: "manage_card_reissue_mobile_message".localized(), 
+left: "취소", 
+right: "확인"
+
+title: "카드 신청 취소"
+message: "신청을 취소할까요?"
+left: "취소"
+right: "확인"
+
+title: "취소하시겠습니까?"
+message: "당일 취소 후 재발급 시\n수수료가 부과되지 않습니다."
+left: "닫기"
+right: "신청 취소"
+
+title: "배송업체 웹사이트로 연결",
+message: "외부 링크로 연결됩니다.\n5~10 영업일 내에 실물카드\n수령이 가능합니다.",
+left: "취소",
+right: "연결",
+
+title: "배송업체 웹사이트로 연결",
+message: "외부 링크로 연결됩니다.\n2~5 영업일 내에 거점까지 카드가 도착합니다.",
+left: "취소",
+right: "확인",
+
+title: "안내",
+message: "[필수] 해당 기능을 이용하시려면 위치 권한을 허용해 주세요.\n(휴대폰 설정 > 트래블월렛)", 
+left: "취소", 
+right: "지금 설정"
+
+-------------------------------------------------------------------------------- 버튼 1개 (버튼명: "확인")
+
+title:"탈옥기기", 
+message: "탈옥된 기기에서는 트래블월렛을 이용하실 수 없습니다."
+
+
+title: "마케팅 푸시 동의",
+message: "\(Date().yMdKrString) 트래블월렛 마케팅 푸시 동의 처리 되었습니다.",
+
+
+title: "계좌인증 확인", 
+message: "인증이 완료되지 않았습니다.\n인증을 완료하고 버튼을 눌러주세요."
+
+title: "안내"
+message: "계좌 추가가 완료되었습니다.
+
+title: "인증실패"
+message: "서버 메시"
+
+title: "안내"
+message: "영문 성을 입력하셔야합니다."
+
+title: "안내"
+message: "영문 이름을 입력하셔야합니다."
+
+title: "안내"
+message: "직업을 입력하셔야합니다.";
+
+title: "안내"
+message: "주소를 입력하셔야합니다.";
+
+title: "안내"
+message: "상세주소를 입력하셔야합니다.";
+
+title: "안내"
+message: "바르지 않은 면허번호입니다.";
+
+title: "안내"
+message: "입력하신 일련번호를 확인해주세요.";
+
+title: "안내"
+message: "발급 일자를 입력하셔야합니다.";
+
+title: "안내"
+message: "주민등록번호 인식에 실패했습니다.";
+
+title: "안내"
+message: "발급 일자 인식에 실패했습니다.";
+
+title: "안내"
+message: "면허 번호 인식에 실패했습니다.";
+
+title: "카메라 접근 요청"
+message: "카메라 접근 권한이 허용되지 않았습니다.\n'확인'버튼을 누르시면 접근 권한 설정 화면으로 이동합니다."
+
+title: "안내"
+message: "외화간 환전을 진행할 수 없습니다.\n충전후에 다시 시도해주세요."
+
+title: "안내"
+message: "포인트로 충전된 금액은\n외화간 환전이 불가능합니다."
+
+title: "안내"
+message: "숫자 코드를 다시 확인해 주세요."
+
+title: "동일국가선택 불가"
+message: "동일한 화폐로는 환전이 불가능합니다.\n환전할 국가를 변경해주세요."
+
+title: "안내"
+message: "친구간 송금을 진행할 수 없습니다.\n충전후에 다시 시도해주세요."
+
+title: "신분증 진위 확인 성공"
+message: "신분증 진위 여부 확인에 성공하였습니다."
+
+title: "안내"
+message: "포인트로 충전된 금액은\n송금이 불가능합니다."
+
+title: "안내"
+message: "송금 할 수 있는 최소금액은\n\(TWCountryInfos.shared.getCurrencySymbol(currency: currency))\(minAmount.toTypeA())입니다."
+
+title: "안내"
+message: "N빵 결제 그룹에 이미 %@명의 멤버가 있어, 참여할 수 없습니다. 대표에게 확인 후 다시 시도해주세요."
+
+title: "안내"
+message: "5분이 초과되면\n1/N 결제로 전환됩니다."
+
+title: "안내"
+message: "시작 일자를 종료 일자보다 이전으로 선택해 주세요."
+
+title: "안내"
+message: "송금 서비스 이용은 내국인만 이용 가능합니다."
+
+title: "현금 전환 불가",
+message: "현금 전환 가능한 포인트가 없습니다.\n신용카드 적립 포인트만 출금 가능합니다."
+
+title: "일일 신청 횟수 초과";
+message: "1일 1회 신청 가능합니다.\n내일 00시 이후 다시 시도해주세요."
+
+title: "수정이 완료되었습니다.";
+message: "수정하신 정보로 회원 정보가 변경되었습니다.";
+
+title: "안내"
+message: "환율을 불러오는데 실패했습니다."
+
+title: "탈퇴 완료", 
+message: "탈퇴가 완료되었습니다.\n그동안 트래블월렛을 이용해 주셔서 감사합니다."
+
+title: "안내", 
+message: "정상적으로 삭제되었습니다."
+
+title: "안내", 
+message: "필수 입력 사항을 채워주세요.\n별점, 평가, 카테고리는 필수 입력 항목입니다."
+
+title: "안내", 
+message: "필수 입력 사항을 채워주세요.\n별점, 평가, 카테고리는 필수 입력 항목입니다."
+
+title: "안내", 
+message: "정상적으로 저장되었습니다."
+
+title: "Off", 
+message: "카드 Off 상태에서는\n카드 결제시 승인이 거절됩니다."
+
+title: "해지 불가", 
+message: "실물카드를 먼저 해지해주세요."
+
+title: "배송조회 준비중",
+message: "배송업체에 정보 제공을 요청하였습니다.\n정보를 수신하기까지 다소 시간이 소요됩니다."
+
+title: "수령 방식 변경 완료", 
+message: "수령 방식이 성공적으로\n변경되었습니다."
+
+title: "안내"
+message: "해지사유를 입력하셔야합니다."
+
+title: 해지 불가"
+message: "환불 가능한 선불충전금이 있습니다. 환불 후 다시 시도해주세요."
+
+title: 해지 불가";
+message: "마이너스 상태인 선불충전금이 있습니다. 고객센터에 문의해주세요."
+
+title: "안내"
+message: "비밀번호가 변경되었습니다."
+
+title: "안내"
+message: "비밀번호가 일치하지 않습니다."
+
+title: "안내"
+message: "다시 시도해주세요"
+
+title: "안내"
+message: "카드 비밀번호가 변경되었습니다."
+
+title:"네트워크 오류",
+message: "네트워크 상태를 확인해주세요.\n인터넷이 연결되어 있지 않습니다."
+
+title:"안내",
+message: "앱을 실행하기 위한 필수 데이터를 받아올 수 없습니다."
+
+-------------------------------------------------------------------------------- 버튼 1개
+
+title: "자동이체 등록 문자가 왔나요?"
+message: "외화 환전 또는 충전 시 일회성으로 자동 출금된다는 안내 문자입니다.\n외화 환전/충전 외에는 출금되지 않으니 안심하세요.",
+button: "이해했어요!"
+
+
+title: "알림"
+message: "장시간 사용하지 않아 로그아웃되었습니다. 다시 로그인해주세요."
+button: "확인"
+
+---------------------------
 
  public extension UIImage {
 
