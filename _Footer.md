@@ -1,5 +1,22 @@
 ```
 
+- 개발 완료시(PR 올리기전)
+    - 빌드 실패하지 않는지
+    - 작업으로 인해 Warning이 발생하지 않았느지
+    - Code Convention
+        - Reactor
+            - action/mutate/state 순으로 되어있는지
+            - initialState가 init 내부에서 생성해야함
+            - dependency가 init 내부에서 생성해야함
+        - Model
+            - coding-keys, empty가 extension으로 빠져있는지
+            - Child model이 하위에 선언이 되어있는지
+    - 접근제어자 지정이 필요한곳에 선언이 잘되어있는지
+    - Asset 파일명 중복체크(camel, snake 변환시 중복되지 않는지)
+    - UIImage(named:) → UIImage(resource:)
+
+
+
 //
 //  LocationManager.swift
 //
