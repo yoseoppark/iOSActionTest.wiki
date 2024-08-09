@@ -1,5 +1,5 @@
 ```
-
+[mtoong://travel-wallet.com/kiosk_authentication?authentication_code=CvBg10560424&kiosk_code=NH9009                                                                                                                                                                                                                                                                                                                                                                                                                  ]
 e9f03db89fc62b0da980de4b49c56ff564a2532c
 
 case .krw:
